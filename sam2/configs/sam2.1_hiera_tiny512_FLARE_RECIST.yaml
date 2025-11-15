@@ -13,7 +13,7 @@ scratch:
 
 dataset:
   # PATHS to Dataset
-  folder:  # PATH to Med NPZ folder
+  folder: data/RECIST_train_npz # PATH to Med NPZ folder; changed this
   multiplier: 1
 
 # Video transforms
@@ -218,7 +218,7 @@ trainer:
               training: true
               video_dataset:
                 _target_: training.dataset.vos_raw_dataset.NPZRawDataset
-                folder: /home/jma/Documents/MedSAM2/data/RECIST_train_npz # must be absolute path
+                folder: C:/Users/Computer/Desktop/MedSAM2/data/RECIST_train_npz # must be absolute path
               sampler:
                 _target_: training.dataset.vos_sampler.RandomUniformSampler
                 num_frames: ${scratch.num_frames}
@@ -295,7 +295,7 @@ trainer:
       focal_alpha_obj_score: -1.0
 
   distributed:
-    backend: nccl #  gloo or nccl
+    backend: gloo #  gloo or nccl
     find_unused_parameters: True
 
   logging:
@@ -325,7 +325,7 @@ trainer:
 
 launcher:
   num_nodes: 1
-  gpus_per_node: 4
+  gpus_per_node: 1
   experiment_log_dir: exp_log # Path to log directory, defaults to ./sam2_logs/${config_name}
 
 # SLURM args if running on a cluster

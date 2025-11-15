@@ -21,6 +21,7 @@ import torch.distributed as dist
 from iopath.common.file_io import g_pathmgr
 from omegaconf import OmegaConf
 
+import platform # added
 
 def multiply_all(*args):
     return np.prod(np.array(args)).item()
@@ -74,8 +75,14 @@ def setup_distributed_backend(backend, timeout_mins):
     # of waiting
     os.environ["TORCH_NCCL_ASYNC_ERROR_HANDLING"] = "1"
     logging.info(f"Setting up torch.distributed with a timeout of {timeout_mins} mins")
-    dist.init_process_group(backend=backend, timeout=timedelta(minutes=timeout_mins))
-    return dist.get_rank()
+    print("backend: HERE HERE HERE ", backend)
+    world_size = int(os.environ.get("WORLD_SIZE", 1))
+    if world_size == 1: # doing this for Windows support
+        dist.init_process_group(backend=backend, init_method="env://", world_size=world_size, rank=int(os.environ.get("RANK", 0)), timeout=timedelta(minutes=timeout_mins))
+        return 0
+    else:
+        dist.init_process_group(backend=backend, timeout=timedelta(minutes=timeout_mins))
+        return dist.get_rank()
 
 
 def get_machine_local_and_dist_rank():

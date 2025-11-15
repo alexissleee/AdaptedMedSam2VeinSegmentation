@@ -1,0 +1,940 @@
+INFO 2025-11-14 02:49:57,522 train_utils.py: 115: MACHINE SEED: 9225
+INFO 2025-11-14 02:49:57,528 train_utils.py: 161: Logging ENV_VARIABLES
+INFO 2025-11-14 02:49:57,528 train_utils.py: 162: ALLUSERSPROFILE=C:\ProgramData
+APPDATA=C:\Users\Computer\AppData\Roaming
+CHOCOLATEYINSTALL=C:\ProgramData\chocolatey
+CHOCOLATEYLASTPATHUPDATE=133584719831829270
+CMAKE_PREFIX_PATH=C:\Qt\6.0.3\mingw81_64\lib\cmake\Qt6
+COMMONPROGRAMFILES=C:\Program Files\Common Files
+COMMONPROGRAMFILES(X86)=C:\Program Files (x86)\Common Files
+COMMONPROGRAMW6432=C:\Program Files\Common Files
+COMPUTERNAME=DESKTOP-U0BBEJP
+COMSPEC=C:\WINDOWS\system32\cmd.exe
+CONDA_DEFAULT_ENV=medsam2
+CONDA_EXE=C:\Users\Computer\anaconda3\Scripts\conda.exe
+CONDA_PREFIX=C:\Users\Computer\anaconda3\envs\medsam2
+CONDA_PROMPT_MODIFIER=(medsam2) 
+CONDA_PYTHON_EXE=C:\Users\Computer\anaconda3\python.exe
+CONDA_SHLVL=1
+CUDA_MODULE_LOADING=LAZY
+CUDA_PATH=C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0
+CUDA_PATH_V11_0=C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0
+CUDA_VISIBLE_DEVICES=0
+DRIVERDATA=C:\Windows\System32\Drivers\DriverData
+EIGEN3_DIR=C:\Users\Computer\Downloads\eigen-3.4.0\build\install
+ERLANG_HOME=C:\Program Files\erl9.2
+HOMEDRIVE=C:
+HOMEPATH=\Users\Computer
+HYDRA_FULL_ERROR=1
+IVIROOTDIR32=C:\Program Files (x86)\IVI Foundation\IVI\
+IVIROOTDIR64=C:\Program Files\IVI Foundation\IVI\
+LOCALAPPDATA=C:\Users\Computer\AppData\Local
+LOCAL_RANK=0
+LOGONSERVER=\\DESKTOP-U0BBEJP
+MASTER_ADDR=localhost
+MASTER_PORT=42327
+NIDAQMXSWITCHDIR=C:\Program Files (x86)\National Instruments\NI-DAQ\Switch\
+NIEXTCCOMPILERSUPP=C:\Program Files (x86)\National Instruments\Shared\ExternalCompilerSupport\C\
+NIIVIPATH=C:\Program Files (x86)\IVI Foundation\IVI\
+NIVERISTAND_ROOT=C:\VeriStand
+NI_MO_INSTALL_PATH=C:\Users\Public\Documents\National Instruments\model_optimizer\
+NUMBER_OF_PROCESSORS=16
+NVCUDASAMPLES11_0_ROOT=C:\ProgramData\NVIDIA Corporation\CUDA Samples\v11.0
+NVCUDASAMPLES_ROOT=C:\ProgramData\NVIDIA Corporation\CUDA Samples\v11.0
+NVTOOLSEXT_PATH=C:\Program Files\NVIDIA Corporation\NvToolsExt\
+OH_SDK_BASE=E:\OpenHaptics\Developer\3.5.0
+OMP_WAIT_POLICY=PASSIVE
+ONEDRIVE=C:\Users\Computer\OneDrive
+OS=Windows_NT
+OV_MO_INSTALL_PATH=C:\Users\Public\Documents\National Instruments\intel_model_optimizer\
+OV_NI_PLUGIN_DIR=C:\Program Files\National Instruments\Shared\OpenVINO\
+PATH=C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\bin;C:\Users\Computer\anaconda3\envs\medsam2;C:\Users\Computer\anaconda3\envs\medsam2\Library\mingw-w64\bin;C:\Users\Computer\anaconda3\envs\medsam2\Library\usr\bin;C:\Users\Computer\anaconda3\envs\medsam2\Library\bin;C:\Users\Computer\anaconda3\envs\medsam2\Scripts;C:\Users\Computer\anaconda3\envs\medsam2\bin;C:\Users\Computer\anaconda3\condabin;C:\Program Files\National Instruments\Shared\OpenVINO;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\libnvvp;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0;C:\Windows\System32\OpenSSH;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\Nsight Compute 2020.1.1;C:\Program Files (x86)\Microsoft SQL Server\80\Tools\Binn;C:\Program Files (x86)\IVI Foundation\VISA\WinNT\Bin;C:\Program Files\IVI Foundation\VISA\Win64\Bin;C:\Program Files (x86)\Microsoft SQL Server\110\Tools\Binn;C:\Program Files (x86)\Microsoft SQL Server\110\DTS\Binn;C:\Program Files (x86)\National Instruments\Shared\LabVIEW CLI;C:\Program Files (x86)\IVI Foundation\IVI\bin;C:\Program Files\IVI Foundation\IVI\bin;C:\Program Files (x86)\IVI Foundation\VISA\WinNT\Bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\110\Tools\Binn;C:\Program Files (x86)\Microsoft SQL Server\120\Tools\Binn;C:\Program Files\Microsoft SQL Server\120\Tools\Binn;C:\Program Files\Microsoft SQL Server\120\DTS\Binn;C:\Program Files (x86)\Windows Kits\8.1\Windows Performance Toolkit;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\dotnet;C:\Program Files\Microsoft SQL Server\130\Tools\Binn;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn;C:\Qt\Tools\mingw810_64\bin;C:\Program Files\Git\cmd;C:\Program Files\Redis;C:\Program Files\Microsoft Windows Performance Toolkit;C:\opencv-4.8\build\x64\vc16\bin;C:\opencv-4.8\build\x64\vc16\lib;C:\Program Files\CMake\bin;C:\opencv_build\install\x64\vc15\bin;C:\ProgramData\chocolatey\bin;C:\Program Files (x86)\Microsoft SQL Server\100\Tools\Binn;C:\Program Files\Microsoft SQL Server\100\Tools\Binn;C:\Program Files\Microsoft SQL Server\100\DTS\Binn;C:\mingw64\bin;C:\Users\Computer\AppData\Local\Programs\Python\Python36;C:\Users\Computer\AppData\Local\Programs\Python\Python36\Scripts;C:\Users\Computer\AppData\Local\Programs\Python\Python36-32\Scripts;C:\Users\Computer\AppData\Local\Programs\Python\Python36-32;C:\Users\Computer\.cargo\bin;C:\Users\Computer\AppData\Local\Microsoft\WindowsApps;C:\Users\Computer\.dotnet\tools;C:\Users\Computer\AppData\Local\GitHubDesktop\bin;C:\Users\Computer\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Computer\AppData\Local\Programs\Python\Python39\Scripts;C:\Users\Computer\AppData\Local\Programs\Python\Python39;C:\Program Files\NVIDIA\CUDNN\v8.0\bin;E:\vcpkg\installed\x64-windows\bin;C:\Users\Computer\AppData\Local\Box\Box Edit
+PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+PROCESSOR_ARCHITECTURE=AMD64
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 165 Stepping 5, GenuineIntel
+PROCESSOR_LEVEL=6
+PROCESSOR_REVISION=a505
+PROGRAMDATA=C:\ProgramData
+PROGRAMFILES=C:\Program Files
+PROGRAMFILES(X86)=C:\Program Files (x86)
+PROGRAMW6432=C:\Program Files
+PSMODULEPATH=C:\Users\Computer\Documents\WindowsPowerShell\Modules;C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules;C:\Program Files (x86)\Microsoft SQL Server\110\Tools\PowerShell\Modules\;C:\Program Files (x86)\Microsoft SQL Server\120\Tools\PowerShell\Modules\
+PUBLIC=C:\Users\Public
+RABBITMQ_BASE=C:\ProgramData\RabbitMQ
+RABBITMQ_CONFIG_FILE="C:\ProgramData\National Instruments\Skyline\RabbitMQ\rabbitmq"
+RABBITMQ_NODENAME=rabbit@localhost
+RANK=0
+SESSIONNAME=Console
+SSL_CERT_FILE=C:\Users\Computer\anaconda3\envs\medsam2\Library\ssl\cacert.pem
+SW_SIM_HYDRA=C:\Program Files\Common Files\SolidWorks Shared\Simulation Worker Agent\
+SW_SIM_MPIT=INTELMPI
+SW_SIM_TEMP=C:\ProgramData\SOLIDWORKS\SW_net_sim_temp\
+SYSTEMDRIVE=C:
+SYSTEMROOT=C:\WINDOWS
+TEMP=C:\Users\Computer\AppData\Local\Temp
+TMP=C:\Users\Computer\AppData\Local\Temp
+TORCH_NCCL_ASYNC_ERROR_HANDLING=1
+USERDOMAIN=DESKTOP-U0BBEJP
+USERDOMAIN_ROAMINGPROFILE=DESKTOP-U0BBEJP
+USERNAME=Computer
+USERPROFILE=C:\Users\Computer
+VCIIDLDIR=C:\Program Files\HMS\Ixxat VCI\sdk\idl
+VCISDKDIR=C:\Program Files\HMS\Ixxat VCI\sdk\vci
+VS100COMNTOOLS=C:\Program Files (x86)\Microsoft Visual Studio 10.0\Common7\Tools\
+VS140COMNTOOLS=C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\Tools\
+VXIPNPPATH=C:\Program Files (x86)\IVI Foundation\VISA\
+VXIPNPPATH64=C:\Program Files\IVI Foundation\VISA\
+WINDIR=C:\WINDOWS
+WORLD_SIZE=1
+WSLENV=WT_SESSION:WT_PROFILE_ID:
+WT_PROFILE_ID={61c54bbd-c2c6-5271-96e7-009a87ff44bf}
+WT_SESSION=74b6e57e-dc8c-40a9-8cab-27f03fcfa118
+XILINX=C:\NIFPGA\programs\Xilinx14_7\ISE
+ZES_ENABLE_SYSMAN=1
+_CONDA_EXE=C:\Users\Computer\anaconda3\Scripts\conda.exe
+_CONDA_ROOT=C:\Users\Computer\anaconda3
+__CONDA_OPENSLL_CERT_FILE_SET=1
+
+INFO 2025-11-14 02:56:54,266 train_utils.py: 115: MACHINE SEED: 9225
+INFO 2025-11-14 02:56:54,271 train_utils.py: 161: Logging ENV_VARIABLES
+INFO 2025-11-14 02:56:54,271 train_utils.py: 162: ALLUSERSPROFILE=C:\ProgramData
+APPDATA=C:\Users\Computer\AppData\Roaming
+CHOCOLATEYINSTALL=C:\ProgramData\chocolatey
+CHOCOLATEYLASTPATHUPDATE=133584719831829270
+CMAKE_PREFIX_PATH=C:\Qt\6.0.3\mingw81_64\lib\cmake\Qt6
+COMMONPROGRAMFILES=C:\Program Files\Common Files
+COMMONPROGRAMFILES(X86)=C:\Program Files (x86)\Common Files
+COMMONPROGRAMW6432=C:\Program Files\Common Files
+COMPUTERNAME=DESKTOP-U0BBEJP
+COMSPEC=C:\WINDOWS\system32\cmd.exe
+CONDA_DEFAULT_ENV=medsam2
+CONDA_EXE=C:\Users\Computer\anaconda3\Scripts\conda.exe
+CONDA_PREFIX=C:\Users\Computer\anaconda3\envs\medsam2
+CONDA_PROMPT_MODIFIER=(medsam2) 
+CONDA_PYTHON_EXE=C:\Users\Computer\anaconda3\python.exe
+CONDA_SHLVL=1
+CUDA_MODULE_LOADING=LAZY
+CUDA_PATH=C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0
+CUDA_PATH_V11_0=C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0
+CUDA_VISIBLE_DEVICES=0
+DRIVERDATA=C:\Windows\System32\Drivers\DriverData
+EIGEN3_DIR=C:\Users\Computer\Downloads\eigen-3.4.0\build\install
+ERLANG_HOME=C:\Program Files\erl9.2
+HOMEDRIVE=C:
+HOMEPATH=\Users\Computer
+HYDRA_FULL_ERROR=1
+IVIROOTDIR32=C:\Program Files (x86)\IVI Foundation\IVI\
+IVIROOTDIR64=C:\Program Files\IVI Foundation\IVI\
+LOCALAPPDATA=C:\Users\Computer\AppData\Local
+LOCAL_RANK=0
+LOGONSERVER=\\DESKTOP-U0BBEJP
+MASTER_ADDR=localhost
+MASTER_PORT=58999
+NIDAQMXSWITCHDIR=C:\Program Files (x86)\National Instruments\NI-DAQ\Switch\
+NIEXTCCOMPILERSUPP=C:\Program Files (x86)\National Instruments\Shared\ExternalCompilerSupport\C\
+NIIVIPATH=C:\Program Files (x86)\IVI Foundation\IVI\
+NIVERISTAND_ROOT=C:\VeriStand
+NI_MO_INSTALL_PATH=C:\Users\Public\Documents\National Instruments\model_optimizer\
+NUMBER_OF_PROCESSORS=16
+NVCUDASAMPLES11_0_ROOT=C:\ProgramData\NVIDIA Corporation\CUDA Samples\v11.0
+NVCUDASAMPLES_ROOT=C:\ProgramData\NVIDIA Corporation\CUDA Samples\v11.0
+NVTOOLSEXT_PATH=C:\Program Files\NVIDIA Corporation\NvToolsExt\
+OH_SDK_BASE=E:\OpenHaptics\Developer\3.5.0
+OMP_WAIT_POLICY=PASSIVE
+ONEDRIVE=C:\Users\Computer\OneDrive
+OS=Windows_NT
+OV_MO_INSTALL_PATH=C:\Users\Public\Documents\National Instruments\intel_model_optimizer\
+OV_NI_PLUGIN_DIR=C:\Program Files\National Instruments\Shared\OpenVINO\
+PATH=C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\bin;C:\Users\Computer\anaconda3\envs\medsam2;C:\Users\Computer\anaconda3\envs\medsam2\Library\mingw-w64\bin;C:\Users\Computer\anaconda3\envs\medsam2\Library\usr\bin;C:\Users\Computer\anaconda3\envs\medsam2\Library\bin;C:\Users\Computer\anaconda3\envs\medsam2\Scripts;C:\Users\Computer\anaconda3\envs\medsam2\bin;C:\Users\Computer\anaconda3\condabin;C:\Program Files\National Instruments\Shared\OpenVINO;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\libnvvp;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0;C:\Windows\System32\OpenSSH;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\Nsight Compute 2020.1.1;C:\Program Files (x86)\Microsoft SQL Server\80\Tools\Binn;C:\Program Files (x86)\IVI Foundation\VISA\WinNT\Bin;C:\Program Files\IVI Foundation\VISA\Win64\Bin;C:\Program Files (x86)\Microsoft SQL Server\110\Tools\Binn;C:\Program Files (x86)\Microsoft SQL Server\110\DTS\Binn;C:\Program Files (x86)\National Instruments\Shared\LabVIEW CLI;C:\Program Files (x86)\IVI Foundation\IVI\bin;C:\Program Files\IVI Foundation\IVI\bin;C:\Program Files (x86)\IVI Foundation\VISA\WinNT\Bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\110\Tools\Binn;C:\Program Files (x86)\Microsoft SQL Server\120\Tools\Binn;C:\Program Files\Microsoft SQL Server\120\Tools\Binn;C:\Program Files\Microsoft SQL Server\120\DTS\Binn;C:\Program Files (x86)\Windows Kits\8.1\Windows Performance Toolkit;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\dotnet;C:\Program Files\Microsoft SQL Server\130\Tools\Binn;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn;C:\Qt\Tools\mingw810_64\bin;C:\Program Files\Git\cmd;C:\Program Files\Redis;C:\Program Files\Microsoft Windows Performance Toolkit;C:\opencv-4.8\build\x64\vc16\bin;C:\opencv-4.8\build\x64\vc16\lib;C:\Program Files\CMake\bin;C:\opencv_build\install\x64\vc15\bin;C:\ProgramData\chocolatey\bin;C:\Program Files (x86)\Microsoft SQL Server\100\Tools\Binn;C:\Program Files\Microsoft SQL Server\100\Tools\Binn;C:\Program Files\Microsoft SQL Server\100\DTS\Binn;C:\mingw64\bin;C:\Users\Computer\AppData\Local\Programs\Python\Python36;C:\Users\Computer\AppData\Local\Programs\Python\Python36\Scripts;C:\Users\Computer\AppData\Local\Programs\Python\Python36-32\Scripts;C:\Users\Computer\AppData\Local\Programs\Python\Python36-32;C:\Users\Computer\.cargo\bin;C:\Users\Computer\AppData\Local\Microsoft\WindowsApps;C:\Users\Computer\.dotnet\tools;C:\Users\Computer\AppData\Local\GitHubDesktop\bin;C:\Users\Computer\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Computer\AppData\Local\Programs\Python\Python39\Scripts;C:\Users\Computer\AppData\Local\Programs\Python\Python39;C:\Program Files\NVIDIA\CUDNN\v8.0\bin;E:\vcpkg\installed\x64-windows\bin;C:\Users\Computer\AppData\Local\Box\Box Edit
+PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+PROCESSOR_ARCHITECTURE=AMD64
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 165 Stepping 5, GenuineIntel
+PROCESSOR_LEVEL=6
+PROCESSOR_REVISION=a505
+PROGRAMDATA=C:\ProgramData
+PROGRAMFILES=C:\Program Files
+PROGRAMFILES(X86)=C:\Program Files (x86)
+PROGRAMW6432=C:\Program Files
+PSMODULEPATH=C:\Users\Computer\Documents\WindowsPowerShell\Modules;C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules;C:\Program Files (x86)\Microsoft SQL Server\110\Tools\PowerShell\Modules\;C:\Program Files (x86)\Microsoft SQL Server\120\Tools\PowerShell\Modules\
+PUBLIC=C:\Users\Public
+RABBITMQ_BASE=C:\ProgramData\RabbitMQ
+RABBITMQ_CONFIG_FILE="C:\ProgramData\National Instruments\Skyline\RabbitMQ\rabbitmq"
+RABBITMQ_NODENAME=rabbit@localhost
+RANK=0
+SESSIONNAME=Console
+SSL_CERT_FILE=C:\Users\Computer\anaconda3\envs\medsam2\Library\ssl\cacert.pem
+SW_SIM_HYDRA=C:\Program Files\Common Files\SolidWorks Shared\Simulation Worker Agent\
+SW_SIM_MPIT=INTELMPI
+SW_SIM_TEMP=C:\ProgramData\SOLIDWORKS\SW_net_sim_temp\
+SYSTEMDRIVE=C:
+SYSTEMROOT=C:\WINDOWS
+TEMP=C:\Users\Computer\AppData\Local\Temp
+TMP=C:\Users\Computer\AppData\Local\Temp
+TORCH_NCCL_ASYNC_ERROR_HANDLING=1
+USERDOMAIN=DESKTOP-U0BBEJP
+USERDOMAIN_ROAMINGPROFILE=DESKTOP-U0BBEJP
+USERNAME=Computer
+USERPROFILE=C:\Users\Computer
+VCIIDLDIR=C:\Program Files\HMS\Ixxat VCI\sdk\idl
+VCISDKDIR=C:\Program Files\HMS\Ixxat VCI\sdk\vci
+VS100COMNTOOLS=C:\Program Files (x86)\Microsoft Visual Studio 10.0\Common7\Tools\
+VS140COMNTOOLS=C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\Tools\
+VXIPNPPATH=C:\Program Files (x86)\IVI Foundation\VISA\
+VXIPNPPATH64=C:\Program Files\IVI Foundation\VISA\
+WINDIR=C:\WINDOWS
+WORLD_SIZE=1
+WSLENV=WT_SESSION:WT_PROFILE_ID:
+WT_PROFILE_ID={61c54bbd-c2c6-5271-96e7-009a87ff44bf}
+WT_SESSION=74b6e57e-dc8c-40a9-8cab-27f03fcfa118
+XILINX=C:\NIFPGA\programs\Xilinx14_7\ISE
+ZES_ENABLE_SYSMAN=1
+_CONDA_EXE=C:\Users\Computer\anaconda3\Scripts\conda.exe
+_CONDA_ROOT=C:\Users\Computer\anaconda3
+__CONDA_OPENSLL_CERT_FILE_SET=1
+
+INFO 2025-11-14 09:41:21,624 train_utils.py: 115: MACHINE SEED: 9225
+INFO 2025-11-14 09:41:21,628 train_utils.py: 161: Logging ENV_VARIABLES
+INFO 2025-11-14 09:41:21,629 train_utils.py: 162: ALLUSERSPROFILE=C:\ProgramData
+APPDATA=C:\Users\Computer\AppData\Roaming
+CHOCOLATEYINSTALL=C:\ProgramData\chocolatey
+CHOCOLATEYLASTPATHUPDATE=133584719831829270
+CHROME_CRASHPAD_PIPE_NAME=\\.\pipe\crashpad_4092_IFXQUSBVLNVBXIYI
+CMAKE_PREFIX_PATH=C:\Qt\6.0.3\mingw81_64\lib\cmake\Qt6
+COLORTERM=truecolor
+COMMONPROGRAMFILES=C:\Program Files\Common Files
+COMMONPROGRAMFILES(X86)=C:\Program Files (x86)\Common Files
+COMMONPROGRAMW6432=C:\Program Files\Common Files
+COMPUTERNAME=DESKTOP-U0BBEJP
+COMSPEC=C:\WINDOWS\system32\cmd.exe
+CONDA_DEFAULT_ENV=medsam2
+CONDA_EXE=C:\Users\Computer\anaconda3\Scripts\conda.exe
+CONDA_PREFIX=C:\Users\Computer\anaconda3\envs\medsam2
+CONDA_PREFIX_1=C:\Users\Computer\anaconda3
+CONDA_PROMPT_MODIFIER=(medsam2) 
+CONDA_PYTHON_EXE=C:\Users\Computer\anaconda3\python.exe
+CONDA_SHLVL=2
+CUDA_MODULE_LOADING=LAZY
+CUDA_PATH=C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0
+CUDA_PATH_V11_0=C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0
+CUDA_VISIBLE_DEVICES=0
+DRIVERDATA=C:\Windows\System32\Drivers\DriverData
+EIGEN3_DIR=C:\Users\Computer\Downloads\eigen-3.4.0\build\install
+ERLANG_HOME=C:\Program Files\erl9.2
+FPS_BROWSER_APP_PROFILE_STRING=Internet Explorer
+FPS_BROWSER_USER_PROFILE_STRING=Default
+GIT_ASKPASS=c:\Users\Computer\AppData\Local\Programs\Microsoft VS Code\resources\app\extensions\git\dist\askpass.sh
+HOMEDRIVE=C:
+HOMEPATH=\Users\Computer
+HYDRA_FULL_ERROR=1
+IVIROOTDIR32=C:\Program Files (x86)\IVI Foundation\IVI\
+IVIROOTDIR64=C:\Program Files\IVI Foundation\IVI\
+LANG=en_US.UTF-8
+LOCALAPPDATA=C:\Users\Computer\AppData\Local
+LOCAL_RANK=0
+LOGONSERVER=\\DESKTOP-U0BBEJP
+MASTER_ADDR=localhost
+MASTER_PORT=17604
+NIDAQMXSWITCHDIR=C:\Program Files (x86)\National Instruments\NI-DAQ\Switch\
+NIEXTCCOMPILERSUPP=C:\Program Files (x86)\National Instruments\Shared\ExternalCompilerSupport\C\
+NIIVIPATH=C:\Program Files (x86)\IVI Foundation\IVI\
+NIVERISTAND_ROOT=C:\VeriStand
+NI_MO_INSTALL_PATH=C:\Users\Public\Documents\National Instruments\model_optimizer\
+NUMBER_OF_PROCESSORS=16
+NVCUDASAMPLES11_0_ROOT=C:\ProgramData\NVIDIA Corporation\CUDA Samples\v11.0
+NVCUDASAMPLES_ROOT=C:\ProgramData\NVIDIA Corporation\CUDA Samples\v11.0
+NVTOOLSEXT_PATH=C:\Program Files\NVIDIA Corporation\NvToolsExt\
+OH_SDK_BASE=E:\OpenHaptics\Developer\3.5.0
+OMP_WAIT_POLICY=PASSIVE
+ONEDRIVE=C:\Users\Computer\OneDrive
+ORIGINAL_XDG_CURRENT_DESKTOP=undefined
+OS=Windows_NT
+OV_MO_INSTALL_PATH=C:\Users\Public\Documents\National Instruments\intel_model_optimizer\
+OV_NI_PLUGIN_DIR=C:\Program Files\National Instruments\Shared\OpenVINO\
+PATH=C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\bin;C:\Users\Computer\anaconda3\envs\medsam2;C:\Users\Computer\anaconda3\envs\medsam2\Library\mingw-w64\bin;C:\Users\Computer\anaconda3\envs\medsam2\Library\usr\bin;C:\Users\Computer\anaconda3\envs\medsam2\Library\bin;C:\Users\Computer\anaconda3\envs\medsam2\Scripts;C:\Users\Computer\anaconda3\envs\medsam2\bin;C:\Users\Computer\anaconda3\condabin;C:\Program Files\National Instruments\Shared\OpenVINO;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\libnvvp;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0;C:\Windows\System32\OpenSSH;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\Nsight Compute 2020.1.1;C:\Program Files (x86)\Microsoft SQL Server\80\Tools\Binn;C:\Program Files (x86)\IVI Foundation\VISA\WinNT\Bin;C:\Program Files\IVI Foundation\VISA\Win64\Bin;C:\Program Files (x86)\Microsoft SQL Server\110\Tools\Binn;C:\Program Files (x86)\Microsoft SQL Server\110\DTS\Binn;C:\Program Files (x86)\National Instruments\Shared\LabVIEW CLI;C:\Program Files (x86)\IVI Foundation\IVI\bin;C:\Program Files\IVI Foundation\IVI\bin;C:\Program Files (x86)\IVI Foundation\VISA\WinNT\Bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\110\Tools\Binn;C:\Program Files (x86)\Microsoft SQL Server\120\Tools\Binn;C:\Program Files\Microsoft SQL Server\120\Tools\Binn;C:\Program Files\Microsoft SQL Server\120\DTS\Binn;C:\Program Files (x86)\Windows Kits\8.1\Windows Performance Toolkit;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\dotnet;C:\Program Files\Microsoft SQL Server\130\Tools\Binn;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn;C:\Qt\Tools\mingw810_64\bin;C:\Program Files\Git\cmd;C:\Program Files\Redis;C:\Program Files\Microsoft Windows Performance Toolkit;C:\opencv-4.8\build\x64\vc16\bin;C:\opencv-4.8\build\x64\vc16\lib;C:\Program Files\CMake\bin;C:\opencv_build\install\x64\vc15\bin;C:\ProgramData\chocolatey\bin;C:\Program Files (x86)\Microsoft SQL Server\100\Tools\Binn;C:\Program Files\Microsoft SQL Server\100\Tools\Binn;C:\Program Files\Microsoft SQL Server\100\DTS\Binn;C:\mingw64\bin;C:\Users\Computer\AppData\Local\Programs\Python\Python36;C:\Users\Computer\AppData\Local\Programs\Python\Python36\Scripts;C:\Users\Computer\AppData\Local\Programs\Python\Python36-32\Scripts;C:\Users\Computer\AppData\Local\Programs\Python\Python36-32;C:\Users\Computer\.cargo\bin;C:\Users\Computer\AppData\Local\Microsoft\WindowsApps;C:\Users\Computer\.dotnet\tools;C:\Users\Computer\AppData\Local\GitHubDesktop\bin;C:\Users\Computer\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Computer\AppData\Local\Programs\Python\Python39\Scripts;C:\Users\Computer\AppData\Local\Programs\Python\Python39;C:\Program Files\NVIDIA\CUDNN\v8.0\bin;E:\vcpkg\installed\x64-windows\bin;C:\Users\Computer\AppData\Local\Box\Box Edit
+PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+POWERSHELL_DISTRIBUTION_CHANNEL=PSES
+PROCESSOR_ARCHITECTURE=AMD64
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 165 Stepping 5, GenuineIntel
+PROCESSOR_LEVEL=6
+PROCESSOR_REVISION=a505
+PROGRAMDATA=C:\ProgramData
+PROGRAMFILES=C:\Program Files
+PROGRAMFILES(X86)=C:\Program Files (x86)
+PROGRAMW6432=C:\Program Files
+PSEXECUTIONPOLICYPREFERENCE=Bypass
+PSMODULEPATH=C:\Users\Computer\Documents\WindowsPowerShell\Modules;C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules;C:\Program Files (x86)\Microsoft SQL Server\110\Tools\PowerShell\Modules\;C:\Program Files (x86)\Microsoft SQL Server\120\Tools\PowerShell\Modules\;c:\Users\Computer\.vscode\extensions\ms-vscode.powershell-2025.4.0\modules
+PUBLIC=C:\Users\Public
+RABBITMQ_BASE=C:\ProgramData\RabbitMQ
+RABBITMQ_CONFIG_FILE="C:\ProgramData\National Instruments\Skyline\RabbitMQ\rabbitmq"
+RABBITMQ_NODENAME=rabbit@localhost
+RANK=0
+SESSIONNAME=Console
+SSL_CERT_FILE=C:\Users\Computer\anaconda3\envs\medsam2\Library\ssl\cacert.pem
+SW_SIM_HYDRA=C:\Program Files\Common Files\SolidWorks Shared\Simulation Worker Agent\
+SW_SIM_MPIT=INTELMPI
+SW_SIM_TEMP=C:\ProgramData\SOLIDWORKS\SW_net_sim_temp\
+SYSTEMDRIVE=C:
+SYSTEMROOT=C:\WINDOWS
+TEMP=C:\Users\Computer\AppData\Local\Temp
+TERM_PROGRAM=vscode
+TERM_PROGRAM_VERSION=1.105.1
+TMP=C:\Users\Computer\AppData\Local\Temp
+TORCH_NCCL_ASYNC_ERROR_HANDLING=1
+USERDOMAIN=DESKTOP-U0BBEJP
+USERDOMAIN_ROAMINGPROFILE=DESKTOP-U0BBEJP
+USERNAME=Computer
+USERPROFILE=C:\Users\Computer
+USE_LIBUV=0
+VCIIDLDIR=C:\Program Files\HMS\Ixxat VCI\sdk\idl
+VCISDKDIR=C:\Program Files\HMS\Ixxat VCI\sdk\vci
+VS100COMNTOOLS=C:\Program Files (x86)\Microsoft Visual Studio 10.0\Common7\Tools\
+VS140COMNTOOLS=C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\Tools\
+VSCODE_GIT_ASKPASS_EXTRA_ARGS=
+VSCODE_GIT_ASKPASS_MAIN=c:\Users\Computer\AppData\Local\Programs\Microsoft VS Code\resources\app\extensions\git\dist\askpass-main.js
+VSCODE_GIT_ASKPASS_NODE=C:\Users\Computer\AppData\Local\Programs\Microsoft VS Code\Code.exe
+VSCODE_GIT_IPC_HANDLE=\\.\pipe\vscode-git-d46689fd86-sock
+VSCODE_INJECTION=1
+VSCODE_PYTHON_AUTOACTIVATE_GUARD=1
+VXIPNPPATH=C:\Program Files (x86)\IVI Foundation\VISA\
+VXIPNPPATH64=C:\Program Files\IVI Foundation\VISA\
+WINDIR=C:\WINDOWS
+WORLD_SIZE=1
+XILINX=C:\NIFPGA\programs\Xilinx14_7\ISE
+ZES_ENABLE_SYSMAN=1
+_CONDA_EXE=C:\Users\Computer\anaconda3\Scripts\conda.exe
+_CONDA_ROOT=C:\Users\Computer\anaconda3
+__CONDA_OPENSLL_CERT_FILE_SET=1
+
+INFO 2025-11-14 09:41:21,632 trainer.py: 996: Setting up components: Model, loss, optim, meters etc.
+INFO 2025-11-14 09:41:21,633 logger.py:  66: TensorBoard SummaryWriter instantiated. Files will be stored in: ./exp_log/MedSAM2_FLARE25_RECIST/tensorboard
+INFO 2025-11-14 09:41:21,977 sam2.py:  81: Training with points (sampled from masks) as inputs with p=0.5
+INFO 2025-11-14 09:41:21,980 trainer.py:1066: ====================
+INFO 2025-11-14 09:41:21,980 trainer.py:1067: Summary for model <class 'training.model.sam2.SAM2Train'>
+INFO 2025-11-14 09:41:21,982 trainer.py:1068: Model is SAM2Train(
+  (image_encoder): ImageEncoder(
+    (trunk): Hiera(
+      (patch_embed): PatchEmbed(
+        (proj): Conv2d(3, 96, kernel_size=(7, 7), stride=(4, 4), padding=(3, 3))
+      )
+      (blocks): ModuleList(
+        (0): MultiScaleBlock(
+          (norm1): LayerNorm((96,), eps=1e-06, elementwise_affine=True)
+          (attn): MultiScaleAttention(
+            (qkv): Linear(in_features=96, out_features=288, bias=True)
+            (proj): Linear(in_features=96, out_features=96, bias=True)
+          )
+          (drop_path): Identity()
+          (norm2): LayerNorm((96,), eps=1e-06, elementwise_affine=True)
+          (mlp): MLP(
+            (layers): ModuleList(
+              (0): Linear(in_features=96, out_features=384, bias=True)
+              (1): Linear(in_features=384, out_features=96, bias=True)
+            )
+            (act): GELU(approximate='none')
+          )
+        )
+        (1): MultiScaleBlock(
+          (norm1): LayerNorm((96,), eps=1e-06, elementwise_affine=True)
+          (pool): MaxPool2d(kernel_size=(2, 2), stride=(2, 2), padding=0, dilation=1, ceil_mode=False)
+          (attn): MultiScaleAttention(
+            (q_pool): MaxPool2d(kernel_size=(2, 2), stride=(2, 2), padding=0, dilation=1, ceil_mode=False)
+            (qkv): Linear(in_features=96, out_features=576, bias=True)
+            (proj): Linear(in_features=192, out_features=192, bias=True)
+          )
+          (drop_path): Identity()
+          (norm2): LayerNorm((192,), eps=1e-06, elementwise_affine=True)
+          (mlp): MLP(
+            (layers): ModuleList(
+              (0): Linear(in_features=192, out_features=768, bias=True)
+              (1): Linear(in_features=768, out_features=192, bias=True)
+            )
+            (act): GELU(approximate='none')
+          )
+          (proj): Linear(in_features=96, out_features=192, bias=True)
+        )
+        (2): MultiScaleBlock(
+          (norm1): LayerNorm((192,), eps=1e-06, elementwise_affine=True)
+          (attn): MultiScaleAttention(
+            (qkv): Linear(in_features=192, out_features=576, bias=True)
+            (proj): Linear(in_features=192, out_features=192, bias=True)
+          )
+          (drop_path): Identity()
+          (norm2): LayerNorm((192,), eps=1e-06, elementwise_affine=True)
+          (mlp): MLP(
+            (layers): ModuleList(
+              (0): Linear(in_features=192, out_features=768, bias=True)
+              (1): Linear(in_features=768, out_features=192, bias=True)
+            )
+            (act): GELU(approximate='none')
+          )
+        )
+        (3): MultiScaleBlock(
+          (norm1): LayerNorm((192,), eps=1e-06, elementwise_affine=True)
+          (pool): MaxPool2d(kernel_size=(2, 2), stride=(2, 2), padding=0, dilation=1, ceil_mode=False)
+          (attn): MultiScaleAttention(
+            (q_pool): MaxPool2d(kernel_size=(2, 2), stride=(2, 2), padding=0, dilation=1, ceil_mode=False)
+            (qkv): Linear(in_features=192, out_features=1152, bias=True)
+            (proj): Linear(in_features=384, out_features=384, bias=True)
+          )
+          (drop_path): Identity()
+          (norm2): LayerNorm((384,), eps=1e-06, elementwise_affine=True)
+          (mlp): MLP(
+            (layers): ModuleList(
+              (0): Linear(in_features=384, out_features=1536, bias=True)
+              (1): Linear(in_features=1536, out_features=384, bias=True)
+            )
+            (act): GELU(approximate='none')
+          )
+          (proj): Linear(in_features=192, out_features=384, bias=True)
+        )
+        (4-9): 6 x MultiScaleBlock(
+          (norm1): LayerNorm((384,), eps=1e-06, elementwise_affine=True)
+          (attn): MultiScaleAttention(
+            (qkv): Linear(in_features=384, out_features=1152, bias=True)
+            (proj): Linear(in_features=384, out_features=384, bias=True)
+          )
+          (drop_path): Identity()
+          (norm2): LayerNorm((384,), eps=1e-06, elementwise_affine=True)
+          (mlp): MLP(
+            (layers): ModuleList(
+              (0): Linear(in_features=384, out_features=1536, bias=True)
+              (1): Linear(in_features=1536, out_features=384, bias=True)
+            )
+            (act): GELU(approximate='none')
+          )
+        )
+        (10): MultiScaleBlock(
+          (norm1): LayerNorm((384,), eps=1e-06, elementwise_affine=True)
+          (pool): MaxPool2d(kernel_size=(2, 2), stride=(2, 2), padding=0, dilation=1, ceil_mode=False)
+          (attn): MultiScaleAttention(
+            (q_pool): MaxPool2d(kernel_size=(2, 2), stride=(2, 2), padding=0, dilation=1, ceil_mode=False)
+            (qkv): Linear(in_features=384, out_features=2304, bias=True)
+            (proj): Linear(in_features=768, out_features=768, bias=True)
+          )
+          (drop_path): Identity()
+          (norm2): LayerNorm((768,), eps=1e-06, elementwise_affine=True)
+          (mlp): MLP(
+            (layers): ModuleList(
+              (0): Linear(in_features=768, out_features=3072, bias=True)
+              (1): Linear(in_features=3072, out_features=768, bias=True)
+            )
+            (act): GELU(approximate='none')
+          )
+          (proj): Linear(in_features=384, out_features=768, bias=True)
+        )
+        (11): MultiScaleBlock(
+          (norm1): LayerNorm((768,), eps=1e-06, elementwise_affine=True)
+          (attn): MultiScaleAttention(
+            (qkv): Linear(in_features=768, out_features=2304, bias=True)
+            (proj): Linear(in_features=768, out_features=768, bias=True)
+          )
+          (drop_path): Identity()
+          (norm2): LayerNorm((768,), eps=1e-06, elementwise_affine=True)
+          (mlp): MLP(
+            (layers): ModuleList(
+              (0): Linear(in_features=768, out_features=3072, bias=True)
+              (1): Linear(in_features=3072, out_features=768, bias=True)
+            )
+            (act): GELU(approximate='none')
+          )
+        )
+      )
+    )
+    (neck): FpnNeck(
+      (position_encoding): PositionEmbeddingSine()
+      (convs): ModuleList(
+        (0): Sequential(
+          (conv): Conv2d(768, 256, kernel_size=(1, 1), stride=(1, 1))
+        )
+        (1): Sequential(
+          (conv): Conv2d(384, 256, kernel_size=(1, 1), stride=(1, 1))
+        )
+        (2): Sequential(
+          (conv): Conv2d(192, 256, kernel_size=(1, 1), stride=(1, 1))
+        )
+        (3): Sequential(
+          (conv): Conv2d(96, 256, kernel_size=(1, 1), stride=(1, 1))
+        )
+      )
+    )
+  )
+  (mask_downsample): Conv2d(1, 1, kernel_size=(4, 4), stride=(4, 4))
+  (memory_attention): MemoryAttention(
+    (layers): ModuleList(
+      (0-3): 4 x MemoryAttentionLayer(
+        (self_attn): RoPEAttention(
+          (q_proj): Linear(in_features=256, out_features=256, bias=True)
+          (k_proj): Linear(in_features=256, out_features=256, bias=True)
+          (v_proj): Linear(in_features=256, out_features=256, bias=True)
+          (out_proj): Linear(in_features=256, out_features=256, bias=True)
+        )
+        (cross_attn_image): RoPEAttention(
+          (q_proj): Linear(in_features=256, out_features=256, bias=True)
+          (k_proj): Linear(in_features=64, out_features=256, bias=True)
+          (v_proj): Linear(in_features=64, out_features=256, bias=True)
+          (out_proj): Linear(in_features=256, out_features=256, bias=True)
+        )
+        (linear1): Linear(in_features=256, out_features=2048, bias=True)
+        (dropout): Dropout(p=0.1, inplace=False)
+        (linear2): Linear(in_features=2048, out_features=256, bias=True)
+        (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (norm3): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (dropout1): Dropout(p=0.1, inplace=False)
+        (dropout2): Dropout(p=0.1, inplace=False)
+        (dropout3): Dropout(p=0.1, inplace=False)
+      )
+    )
+    (norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+  )
+  (memory_encoder): MemoryEncoder(
+    (mask_downsampler): MaskDownSampler(
+      (encoder): Sequential(
+        (0): Conv2d(1, 4, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1))
+        (1): LayerNorm2d()
+        (2): GELU(approximate='none')
+        (3): Conv2d(4, 16, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1))
+        (4): LayerNorm2d()
+        (5): GELU(approximate='none')
+        (6): Conv2d(16, 64, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1))
+        (7): LayerNorm2d()
+        (8): GELU(approximate='none')
+        (9): Conv2d(64, 256, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1))
+        (10): LayerNorm2d()
+        (11): GELU(approximate='none')
+        (12): Conv2d(256, 256, kernel_size=(1, 1), stride=(1, 1))
+      )
+    )
+    (pix_feat_proj): Conv2d(256, 256, kernel_size=(1, 1), stride=(1, 1))
+    (fuser): Fuser(
+      (proj): Identity()
+      (layers): ModuleList(
+        (0-1): 2 x CXBlock(
+          (dwconv): Conv2d(256, 256, kernel_size=(7, 7), stride=(1, 1), padding=(3, 3), groups=256)
+          (norm): LayerNorm2d()
+          (pwconv1): Linear(in_features=256, out_features=1024, bias=True)
+          (act): GELU(approximate='none')
+          (pwconv2): Linear(in_features=1024, out_features=256, bias=True)
+          (drop_path): Identity()
+        )
+      )
+    )
+    (position_encoding): PositionEmbeddingSine()
+    (out_proj): Conv2d(256, 64, kernel_size=(1, 1), stride=(1, 1))
+  )
+  (sam_prompt_encoder): PromptEncoder(
+    (pe_layer): PositionEmbeddingRandom()
+    (point_embeddings): ModuleList(
+      (0-3): 4 x Embedding(1, 256)
+    )
+    (not_a_point_embed): Embedding(1, 256)
+    (mask_downscaling): Sequential(
+      (0): Conv2d(1, 4, kernel_size=(2, 2), stride=(2, 2))
+      (1): LayerNorm2d()
+      (2): GELU(approximate='none')
+      (3): Conv2d(4, 16, kernel_size=(2, 2), stride=(2, 2))
+      (4): LayerNorm2d()
+      (5): GELU(approximate='none')
+      (6): Conv2d(16, 256, kernel_size=(1, 1), stride=(1, 1))
+    )
+    (no_mask_embed): Embedding(1, 256)
+  )
+  (sam_mask_decoder): MaskDecoder(
+    (transformer): TwoWayTransformer(
+      (layers): ModuleList(
+        (0-1): 2 x TwoWayAttentionBlock(
+          (self_attn): Attention(
+            (q_proj): Linear(in_features=256, out_features=256, bias=True)
+            (k_proj): Linear(in_features=256, out_features=256, bias=True)
+            (v_proj): Linear(in_features=256, out_features=256, bias=True)
+            (out_proj): Linear(in_features=256, out_features=256, bias=True)
+          )
+          (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+          (cross_attn_token_to_image): Attention(
+            (q_proj): Linear(in_features=256, out_features=128, bias=True)
+            (k_proj): Linear(in_features=256, out_features=128, bias=True)
+            (v_proj): Linear(in_features=256, out_features=128, bias=True)
+            (out_proj): Linear(in_features=128, out_features=256, bias=True)
+          )
+          (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+          (mlp): MLP(
+            (layers): ModuleList(
+              (0): Linear(in_features=256, out_features=2048, bias=True)
+              (1): Linear(in_features=2048, out_features=256, bias=True)
+            )
+            (act): ReLU()
+          )
+          (norm3): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+          (norm4): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+          (cross_attn_image_to_token): Attention(
+            (q_proj): Linear(in_features=256, out_features=128, bias=True)
+            (k_proj): Linear(in_features=256, out_features=128, bias=True)
+            (v_proj): Linear(in_features=256, out_features=128, bias=True)
+            (out_proj): Linear(in_features=128, out_features=256, bias=True)
+          )
+        )
+      )
+      (final_attn_token_to_image): Attention(
+        (q_proj): Linear(in_features=256, out_features=128, bias=True)
+        (k_proj): Linear(in_features=256, out_features=128, bias=True)
+        (v_proj): Linear(in_features=256, out_features=128, bias=True)
+        (out_proj): Linear(in_features=128, out_features=256, bias=True)
+      )
+      (norm_final_attn): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+    )
+    (iou_token): Embedding(1, 256)
+    (mask_tokens): Embedding(4, 256)
+    (obj_score_token): Embedding(1, 256)
+    (output_upscaling): Sequential(
+      (0): ConvTranspose2d(256, 64, kernel_size=(2, 2), stride=(2, 2))
+      (1): LayerNorm2d()
+      (2): GELU(approximate='none')
+      (3): ConvTranspose2d(64, 32, kernel_size=(2, 2), stride=(2, 2))
+      (4): GELU(approximate='none')
+    )
+    (conv_s0): Conv2d(256, 32, kernel_size=(1, 1), stride=(1, 1))
+    (conv_s1): Conv2d(256, 64, kernel_size=(1, 1), stride=(1, 1))
+    (output_hypernetworks_mlps): ModuleList(
+      (0-3): 4 x MLP(
+        (layers): ModuleList(
+          (0-1): 2 x Linear(in_features=256, out_features=256, bias=True)
+          (2): Linear(in_features=256, out_features=32, bias=True)
+        )
+        (act): ReLU()
+      )
+    )
+    (iou_prediction_head): MLP(
+      (layers): ModuleList(
+        (0-1): 2 x Linear(in_features=256, out_features=256, bias=True)
+        (2): Linear(in_features=256, out_features=4, bias=True)
+      )
+      (act): ReLU()
+    )
+    (pred_obj_score_head): MLP(
+      (layers): ModuleList(
+        (0-1): 2 x Linear(in_features=256, out_features=256, bias=True)
+        (2): Linear(in_features=256, out_features=1, bias=True)
+      )
+      (act): ReLU()
+    )
+  )
+  (obj_ptr_proj): MLP(
+    (layers): ModuleList(
+      (0-2): 3 x Linear(in_features=256, out_features=256, bias=True)
+    )
+    (act): ReLU()
+  )
+  (obj_ptr_tpos_proj): Linear(in_features=256, out_features=64, bias=True)
+)
+INFO 2025-11-14 09:41:21,990 trainer.py:1069: 	Total parameters 39.0 M
+INFO 2025-11-14 09:41:21,990 trainer.py:1070: 	Trainable parameters 39.0 M
+INFO 2025-11-14 09:41:21,991 trainer.py:1073: 	Non-Trainable parameters 0  
+INFO 2025-11-14 09:41:21,991 trainer.py:1076: ====================
+INFO 2025-11-14 09:41:21,997 trainer.py:1030: Finished setting up components: Model, loss, optim, meters etc.
+INFO 2025-11-14 09:41:21,997 trainer.py: 314: Moving components to device cuda:0 and local rank 0.
+INFO 2025-11-14 09:41:22,140 trainer.py: 320: Done moving components to device cuda:0 and local rank 0.
+INFO 2025-11-14 09:41:22,154 optimizer.py: 248: Matches for param_name [image_encoder.*]: {'image_encoder.trunk.blocks.1.norm2.bias', 'image_encoder.trunk.blocks.2.mlp.layers.1.weight', 'image_encoder.trunk.blocks.4.norm2.weight', 'image_encoder.trunk.blocks.3.norm1.weight', 'image_encoder.trunk.blocks.0.mlp.layers.0.bias', 'image_encoder.trunk.blocks.1.proj.bias', 'image_encoder.trunk.blocks.8.attn.proj.bias', 'image_encoder.trunk.blocks.10.mlp.layers.0.bias', 'image_encoder.trunk.blocks.5.mlp.layers.1.weight', 'image_encoder.trunk.blocks.1.mlp.layers.1.weight', 'image_encoder.trunk.blocks.3.mlp.layers.0.weight', 'image_encoder.trunk.blocks.7.attn.qkv.weight', 'image_encoder.trunk.blocks.6.norm1.bias', 'image_encoder.trunk.blocks.9.norm1.bias', 'image_encoder.trunk.blocks.11.mlp.layers.0.weight', 'image_encoder.trunk.blocks.10.proj.bias', 'image_encoder.trunk.blocks.9.attn.qkv.bias', 'image_encoder.trunk.blocks.6.mlp.layers.0.weight', 'image_encoder.trunk.blocks.1.norm1.bias', 'image_encoder.trunk.pos_embed_window', 'image_encoder.trunk.blocks.7.mlp.layers.1.bias', 'image_encoder.trunk.blocks.2.attn.qkv.weight', 'image_encoder.trunk.blocks.1.attn.proj.bias', 'image_encoder.trunk.blocks.5.attn.qkv.weight', 'image_encoder.trunk.blocks.5.attn.proj.bias', 'image_encoder.trunk.blocks.8.mlp.layers.0.bias', 'image_encoder.trunk.blocks.3.attn.proj.bias', 'image_encoder.neck.convs.1.conv.bias', 'image_encoder.trunk.blocks.9.norm1.weight', 'image_encoder.neck.convs.0.conv.weight', 'image_encoder.trunk.blocks.4.mlp.layers.1.bias', 'image_encoder.trunk.blocks.0.attn.proj.weight', 'image_encoder.trunk.blocks.5.norm2.bias', 'image_encoder.trunk.blocks.7.norm2.weight', 'image_encoder.neck.convs.1.conv.weight', 'image_encoder.trunk.blocks.9.attn.proj.weight', 'image_encoder.trunk.patch_embed.proj.weight', 'image_encoder.trunk.blocks.1.mlp.layers.0.weight', 'image_encoder.trunk.blocks.2.attn.proj.bias', 'image_encoder.trunk.blocks.5.norm1.weight', 'image_encoder.trunk.blocks.3.attn.proj.weight', 'image_encoder.trunk.blocks.9.norm2.weight', 'image_encoder.trunk.blocks.5.mlp.layers.0.bias', 'image_encoder.trunk.blocks.2.norm1.bias', 'image_encoder.trunk.blocks.1.norm2.weight', 'image_encoder.trunk.blocks.2.norm2.weight', 'image_encoder.trunk.blocks.4.attn.proj.bias', 'image_encoder.trunk.blocks.9.attn.qkv.weight', 'image_encoder.trunk.blocks.4.norm1.bias', 'image_encoder.trunk.blocks.8.attn.qkv.weight', 'image_encoder.trunk.blocks.7.attn.proj.bias', 'image_encoder.trunk.blocks.0.norm2.weight', 'image_encoder.trunk.blocks.6.attn.proj.weight', 'image_encoder.trunk.blocks.4.attn.proj.weight', 'image_encoder.trunk.blocks.10.mlp.layers.1.weight', 'image_encoder.trunk.blocks.8.norm1.weight', 'image_encoder.trunk.blocks.11.attn.qkv.weight', 'image_encoder.trunk.blocks.3.norm2.weight', 'image_encoder.trunk.blocks.11.norm2.bias', 'image_encoder.trunk.blocks.8.mlp.layers.0.weight', 'image_encoder.trunk.blocks.0.mlp.layers.1.bias', 'image_encoder.trunk.blocks.5.norm2.weight', 'image_encoder.trunk.blocks.9.mlp.layers.0.weight', 'image_encoder.trunk.blocks.5.attn.qkv.bias', 'image_encoder.trunk.blocks.6.mlp.layers.0.bias', 'image_encoder.neck.convs.2.conv.bias', 'image_encoder.trunk.blocks.7.norm1.weight', 'image_encoder.trunk.blocks.4.norm1.weight', 'image_encoder.trunk.blocks.2.mlp.layers.0.weight', 'image_encoder.trunk.blocks.10.attn.qkv.weight', 'image_encoder.trunk.blocks.9.mlp.layers.1.weight', 'image_encoder.trunk.blocks.7.attn.proj.weight', 'image_encoder.trunk.blocks.10.attn.proj.weight', 'image_encoder.trunk.blocks.7.mlp.layers.0.weight', 'image_encoder.trunk.blocks.11.attn.proj.bias', 'image_encoder.trunk.blocks.10.norm2.weight', 'image_encoder.trunk.blocks.3.norm1.bias', 'image_encoder.trunk.blocks.1.norm1.weight', 'image_encoder.trunk.blocks.9.norm2.bias', 'image_encoder.trunk.blocks.2.mlp.layers.1.bias', 'image_encoder.trunk.blocks.1.attn.proj.weight', 'image_encoder.trunk.blocks.3.attn.qkv.weight', 'image_encoder.trunk.blocks.3.proj.weight', 'image_encoder.trunk.blocks.0.attn.qkv.bias', 'image_encoder.trunk.blocks.1.attn.qkv.bias', 'image_encoder.trunk.blocks.5.mlp.layers.0.weight', 'image_encoder.neck.convs.2.conv.weight', 'image_encoder.trunk.blocks.4.mlp.layers.0.weight', 'image_encoder.trunk.blocks.2.attn.proj.weight', 'image_encoder.trunk.blocks.3.attn.qkv.bias', 'image_encoder.trunk.blocks.11.norm1.weight', 'image_encoder.trunk.blocks.10.norm1.weight', 'image_encoder.trunk.blocks.0.norm2.bias', 'image_encoder.trunk.blocks.2.norm2.bias', 'image_encoder.trunk.blocks.6.norm2.bias', 'image_encoder.trunk.blocks.8.norm1.bias', 'image_encoder.trunk.blocks.4.attn.qkv.bias', 'image_encoder.trunk.blocks.3.mlp.layers.1.bias', 'image_encoder.trunk.blocks.2.attn.qkv.bias', 'image_encoder.trunk.blocks.6.mlp.layers.1.weight', 'image_encoder.trunk.blocks.0.mlp.layers.0.weight', 'image_encoder.trunk.blocks.2.norm1.weight', 'image_encoder.trunk.blocks.8.attn.proj.weight', 'image_encoder.trunk.blocks.7.mlp.layers.1.weight', 'image_encoder.trunk.blocks.10.attn.qkv.bias', 'image_encoder.neck.convs.3.conv.weight', 'image_encoder.trunk.blocks.10.mlp.layers.1.bias', 'image_encoder.trunk.blocks.8.mlp.layers.1.bias', 'image_encoder.trunk.blocks.6.mlp.layers.1.bias', 'image_encoder.trunk.blocks.8.mlp.layers.1.weight', 'image_encoder.trunk.blocks.1.proj.weight', 'image_encoder.trunk.blocks.4.mlp.layers.1.weight', 'image_encoder.trunk.blocks.3.mlp.layers.1.weight', 'image_encoder.trunk.blocks.10.mlp.layers.0.weight', 'image_encoder.trunk.blocks.5.norm1.bias', 'image_encoder.trunk.blocks.10.norm1.bias', 'image_encoder.trunk.blocks.1.mlp.layers.1.bias', 'image_encoder.trunk.blocks.0.norm1.bias', 'image_encoder.trunk.blocks.6.norm1.weight', 'image_encoder.trunk.blocks.11.attn.proj.weight', 'image_encoder.trunk.blocks.4.attn.qkv.weight', 'image_encoder.trunk.blocks.7.norm1.bias', 'image_encoder.trunk.blocks.9.mlp.layers.0.bias', 'image_encoder.trunk.blocks.11.norm1.bias', 'image_encoder.neck.convs.0.conv.bias', 'image_encoder.trunk.blocks.9.attn.proj.bias', 'image_encoder.trunk.blocks.0.norm1.weight', 'image_encoder.trunk.blocks.0.mlp.layers.1.weight', 'image_encoder.trunk.blocks.7.norm2.bias', 'image_encoder.trunk.blocks.10.attn.proj.bias', 'image_encoder.trunk.blocks.4.norm2.bias', 'image_encoder.neck.convs.3.conv.bias', 'image_encoder.trunk.blocks.6.norm2.weight', 'image_encoder.trunk.blocks.3.norm2.bias', 'image_encoder.trunk.blocks.10.proj.weight', 'image_encoder.trunk.blocks.6.attn.qkv.weight', 'image_encoder.trunk.blocks.0.attn.qkv.weight', 'image_encoder.trunk.pos_embed', 'image_encoder.trunk.blocks.11.attn.qkv.bias', 'image_encoder.trunk.blocks.6.attn.proj.bias', 'image_encoder.trunk.blocks.5.mlp.layers.1.bias', 'image_encoder.trunk.blocks.0.attn.proj.bias', 'image_encoder.trunk.blocks.8.attn.qkv.bias', 'image_encoder.trunk.blocks.11.mlp.layers.0.bias', 'image_encoder.trunk.blocks.4.mlp.layers.0.bias', 'image_encoder.trunk.blocks.11.norm2.weight', 'image_encoder.trunk.blocks.3.mlp.layers.0.bias', 'image_encoder.trunk.blocks.1.attn.qkv.weight', 'image_encoder.trunk.blocks.11.mlp.layers.1.weight', 'image_encoder.trunk.blocks.7.attn.qkv.bias', 'image_encoder.trunk.blocks.10.norm2.bias', 'image_encoder.trunk.blocks.8.norm2.weight', 'image_encoder.trunk.blocks.6.attn.qkv.bias', 'image_encoder.trunk.blocks.3.proj.bias', 'image_encoder.trunk.blocks.7.mlp.layers.0.bias', 'image_encoder.trunk.blocks.1.mlp.layers.0.bias', 'image_encoder.trunk.blocks.11.mlp.layers.1.bias', 'image_encoder.trunk.patch_embed.proj.bias', 'image_encoder.trunk.blocks.2.mlp.layers.0.bias', 'image_encoder.trunk.blocks.8.norm2.bias', 'image_encoder.trunk.blocks.9.mlp.layers.1.bias', 'image_encoder.trunk.blocks.5.attn.proj.weight'}
+INFO 2025-11-14 09:41:22,157 optimizer.py: 248: Matches for param_name [*bias*]: {'image_encoder.trunk.blocks.1.norm2.bias', 'memory_attention.layers.2.self_attn.q_proj.bias', 'memory_attention.layers.3.norm2.bias', 'memory_encoder.fuser.layers.0.dwconv.bias', 'sam_prompt_encoder.mask_downscaling.3.bias', 'obj_ptr_tpos_proj.bias', 'memory_encoder.fuser.layers.1.pwconv1.bias', 'sam_mask_decoder.transformer.layers.1.self_attn.k_proj.bias', 'memory_attention.layers.3.self_attn.k_proj.bias', 'memory_attention.layers.3.cross_attn_image.q_proj.bias', 'memory_attention.layers.0.cross_attn_image.out_proj.bias', 'sam_mask_decoder.output_hypernetworks_mlps.2.layers.2.bias', 'sam_mask_decoder.transformer.layers.1.self_attn.out_proj.bias', 'image_encoder.trunk.blocks.1.proj.bias', 'image_encoder.trunk.blocks.0.mlp.layers.0.bias', 'image_encoder.trunk.blocks.8.attn.proj.bias', 'memory_attention.layers.1.norm2.bias', 'sam_mask_decoder.transformer.layers.1.self_attn.q_proj.bias', 'image_encoder.trunk.blocks.10.mlp.layers.0.bias', 'memory_attention.layers.1.self_attn.k_proj.bias', 'sam_mask_decoder.output_hypernetworks_mlps.3.layers.0.bias', 'sam_mask_decoder.output_hypernetworks_mlps.2.layers.1.bias', 'memory_encoder.mask_downsampler.encoder.1.bias', 'sam_mask_decoder.transformer.layers.0.self_attn.out_proj.bias', 'sam_mask_decoder.transformer.layers.0.mlp.layers.1.bias', 'image_encoder.trunk.blocks.6.norm1.bias', 'memory_attention.layers.1.linear1.bias', 'memory_attention.layers.2.linear2.bias', 'memory_attention.layers.1.cross_attn_image.q_proj.bias', 'sam_mask_decoder.output_hypernetworks_mlps.1.layers.2.bias', 'image_encoder.trunk.blocks.9.norm1.bias', 'image_encoder.trunk.blocks.10.proj.bias', 'sam_mask_decoder.transformer.layers.1.cross_attn_image_to_token.k_proj.bias', 'memory_attention.layers.1.norm1.bias', 'image_encoder.trunk.blocks.9.attn.qkv.bias', 'memory_encoder.fuser.layers.0.pwconv2.bias', 'image_encoder.trunk.blocks.1.norm1.bias', 'sam_mask_decoder.transformer.final_attn_token_to_image.v_proj.bias', 'sam_mask_decoder.transformer.layers.0.cross_attn_image_to_token.q_proj.bias', 'sam_mask_decoder.output_upscaling.1.bias', 'memory_attention.layers.3.linear1.bias', 'image_encoder.trunk.blocks.7.mlp.layers.1.bias', 'memory_encoder.fuser.layers.1.dwconv.bias', 'memory_attention.layers.1.self_attn.v_proj.bias', 'sam_prompt_encoder.mask_downscaling.0.bias', 'image_encoder.trunk.blocks.1.attn.proj.bias', 'image_encoder.trunk.blocks.5.attn.proj.bias', 'sam_mask_decoder.output_upscaling.0.bias', 'sam_mask_decoder.output_hypernetworks_mlps.2.layers.0.bias', 'image_encoder.trunk.blocks.3.attn.proj.bias', 'sam_mask_decoder.output_hypernetworks_mlps.3.layers.1.bias', 'image_encoder.neck.convs.1.conv.bias', 'image_encoder.trunk.blocks.8.mlp.layers.0.bias', 'sam_mask_decoder.transformer.layers.1.cross_attn_image_to_token.v_proj.bias', 'sam_mask_decoder.transformer.layers.0.cross_attn_token_to_image.out_proj.bias', 'image_encoder.trunk.blocks.4.mlp.layers.1.bias', 'sam_prompt_encoder.mask_downscaling.6.bias', 'image_encoder.trunk.blocks.5.norm2.bias', 'memory_attention.layers.3.cross_attn_image.out_proj.bias', 'memory_attention.layers.1.self_attn.q_proj.bias', 'sam_mask_decoder.conv_s0.bias', 'memory_encoder.out_proj.bias', 'memory_attention.layers.1.self_attn.out_proj.bias', 'sam_mask_decoder.transformer.layers.0.norm3.bias', 'memory_attention.layers.2.self_attn.out_proj.bias', 'sam_mask_decoder.transformer.final_attn_token_to_image.k_proj.bias', 'memory_attention.layers.0.self_attn.out_proj.bias', 'memory_attention.layers.0.cross_attn_image.k_proj.bias', 'image_encoder.trunk.blocks.2.attn.proj.bias', 'memory_attention.layers.3.linear2.bias', 'sam_mask_decoder.transformer.layers.0.self_attn.q_proj.bias', 'sam_mask_decoder.pred_obj_score_head.layers.0.bias', 'memory_attention.layers.0.norm2.bias', 'memory_attention.layers.1.cross_attn_image.v_proj.bias', 'image_encoder.trunk.blocks.5.mlp.layers.0.bias', 'sam_mask_decoder.transformer.layers.0.norm2.bias', 'image_encoder.trunk.blocks.2.norm1.bias', 'memory_encoder.mask_downsampler.encoder.12.bias', 'sam_mask_decoder.iou_prediction_head.layers.2.bias', 'memory_attention.layers.3.norm3.bias', 'memory_attention.layers.2.norm1.bias', 'memory_attention.layers.2.norm3.bias', 'image_encoder.trunk.blocks.4.attn.proj.bias', 'sam_mask_decoder.transformer.layers.1.norm4.bias', 'sam_mask_decoder.transformer.final_attn_token_to_image.q_proj.bias', 'sam_mask_decoder.transformer.layers.0.cross_attn_token_to_image.q_proj.bias', 'image_encoder.trunk.blocks.4.norm1.bias', 'sam_mask_decoder.pred_obj_score_head.layers.2.bias', 'image_encoder.trunk.blocks.7.attn.proj.bias', 'memory_attention.layers.2.self_attn.v_proj.bias', 'memory_encoder.mask_downsampler.encoder.10.bias', 'sam_mask_decoder.transformer.layers.1.mlp.layers.1.bias', 'memory_attention.layers.3.cross_attn_image.v_proj.bias', 'memory_encoder.fuser.layers.1.norm.bias', 'sam_mask_decoder.transformer.layers.1.cross_attn_token_to_image.out_proj.bias', 'memory_attention.norm.bias', 'memory_encoder.mask_downsampler.encoder.3.bias', 'image_encoder.trunk.blocks.11.norm2.bias', 'sam_mask_decoder.transformer.layers.1.mlp.layers.0.bias', 'image_encoder.trunk.blocks.0.mlp.layers.1.bias', 'memory_attention.layers.2.cross_attn_image.out_proj.bias', 'memory_encoder.fuser.layers.0.norm.bias', 'memory_encoder.pix_feat_proj.bias', 'image_encoder.trunk.blocks.5.attn.qkv.bias', 'image_encoder.trunk.blocks.6.mlp.layers.0.bias', 'image_encoder.neck.convs.2.conv.bias', 'memory_attention.layers.2.self_attn.k_proj.bias', 'memory_attention.layers.3.self_attn.v_proj.bias', 'memory_attention.layers.0.self_attn.q_proj.bias', 'sam_mask_decoder.transformer.layers.1.cross_attn_token_to_image.k_proj.bias', 'sam_mask_decoder.transformer.layers.1.cross_attn_image_to_token.q_proj.bias', 'image_encoder.trunk.blocks.11.attn.proj.bias', 'sam_mask_decoder.transformer.layers.0.cross_attn_image_to_token.v_proj.bias', 'memory_attention.layers.1.cross_attn_image.out_proj.bias', 'image_encoder.trunk.blocks.3.norm1.bias', 'image_encoder.trunk.blocks.9.norm2.bias', 'memory_attention.layers.0.cross_attn_image.q_proj.bias', 'sam_prompt_encoder.mask_downscaling.4.bias', 'image_encoder.trunk.blocks.2.mlp.layers.1.bias', 'memory_encoder.mask_downsampler.encoder.6.bias', 'image_encoder.trunk.blocks.0.attn.qkv.bias', 'image_encoder.trunk.blocks.1.attn.qkv.bias', 'memory_attention.layers.0.cross_attn_image.v_proj.bias', 'sam_mask_decoder.output_hypernetworks_mlps.1.layers.1.bias', 'memory_attention.layers.1.linear2.bias', 'sam_mask_decoder.transformer.final_attn_token_to_image.out_proj.bias', 'memory_attention.layers.2.linear1.bias', 'memory_attention.layers.2.cross_attn_image.q_proj.bias', 'sam_mask_decoder.transformer.layers.0.self_attn.k_proj.bias', 'memory_attention.layers.2.norm2.bias', 'image_encoder.trunk.blocks.3.attn.qkv.bias', 'image_encoder.trunk.blocks.0.norm2.bias', 'image_encoder.trunk.blocks.2.norm2.bias', 'image_encoder.trunk.blocks.6.norm2.bias', 'image_encoder.trunk.blocks.8.norm1.bias', 'obj_ptr_proj.layers.1.bias', 'image_encoder.trunk.blocks.4.attn.qkv.bias', 'sam_mask_decoder.iou_prediction_head.layers.1.bias', 'image_encoder.trunk.blocks.2.attn.qkv.bias', 'sam_mask_decoder.transformer.layers.0.cross_attn_image_to_token.out_proj.bias', 'image_encoder.trunk.blocks.3.mlp.layers.1.bias', 'sam_mask_decoder.conv_s1.bias', 'sam_mask_decoder.transformer.layers.1.norm2.bias', 'sam_mask_decoder.transformer.layers.0.cross_attn_image_to_token.k_proj.bias', 'memory_attention.layers.2.cross_attn_image.v_proj.bias', 'sam_mask_decoder.transformer.layers.1.self_attn.v_proj.bias', 'sam_mask_decoder.transformer.layers.1.cross_attn_token_to_image.v_proj.bias', 'image_encoder.trunk.blocks.10.attn.qkv.bias', 'image_encoder.trunk.blocks.10.mlp.layers.1.bias', 'obj_ptr_proj.layers.2.bias', 'memory_encoder.mask_downsampler.encoder.4.bias', 'sam_mask_decoder.transformer.layers.0.cross_attn_token_to_image.v_proj.bias', 'image_encoder.trunk.blocks.8.mlp.layers.1.bias', 'image_encoder.trunk.blocks.6.mlp.layers.1.bias', 'memory_attention.layers.1.cross_attn_image.k_proj.bias', 'memory_encoder.mask_downsampler.encoder.9.bias', 'sam_mask_decoder.output_hypernetworks_mlps.0.layers.0.bias', 'memory_attention.layers.0.norm1.bias', 'memory_encoder.mask_downsampler.encoder.7.bias', 'memory_attention.layers.3.self_attn.out_proj.bias', 'memory_attention.layers.0.norm3.bias', 'sam_mask_decoder.transformer.layers.1.cross_attn_token_to_image.q_proj.bias', 'memory_attention.layers.3.self_attn.q_proj.bias', 'image_encoder.trunk.blocks.5.norm1.bias', 'memory_attention.layers.0.self_attn.k_proj.bias', 'image_encoder.trunk.blocks.10.norm1.bias', 'image_encoder.trunk.blocks.1.mlp.layers.1.bias', 'image_encoder.trunk.blocks.0.norm1.bias', 'sam_mask_decoder.transformer.layers.1.norm1.bias', 'sam_mask_decoder.transformer.layers.0.cross_attn_token_to_image.k_proj.bias', 'sam_mask_decoder.transformer.layers.1.cross_attn_image_to_token.out_proj.bias', 'sam_mask_decoder.transformer.layers.0.norm1.bias', 'sam_mask_decoder.transformer.norm_final_attn.bias', 'image_encoder.trunk.blocks.9.mlp.layers.0.bias', 'image_encoder.trunk.blocks.7.norm1.bias', 'image_encoder.trunk.blocks.11.norm1.bias', 'image_encoder.neck.convs.0.conv.bias', 'image_encoder.trunk.blocks.9.attn.proj.bias', 'sam_mask_decoder.transformer.layers.0.norm4.bias', 'sam_mask_decoder.output_hypernetworks_mlps.0.layers.2.bias', 'sam_mask_decoder.pred_obj_score_head.layers.1.bias', 'sam_mask_decoder.output_upscaling.3.bias', 'image_encoder.trunk.blocks.7.norm2.bias', 'image_encoder.trunk.blocks.10.attn.proj.bias', 'sam_mask_decoder.transformer.layers.0.self_attn.v_proj.bias', 'image_encoder.trunk.blocks.4.norm2.bias', 'memory_encoder.mask_downsampler.encoder.0.bias', 'image_encoder.neck.convs.3.conv.bias', 'image_encoder.trunk.blocks.3.norm2.bias', 'memory_attention.layers.0.self_attn.v_proj.bias', 'image_encoder.trunk.blocks.11.attn.qkv.bias', 'image_encoder.trunk.blocks.6.attn.proj.bias', 'image_encoder.trunk.blocks.5.mlp.layers.1.bias', 'image_encoder.trunk.blocks.0.attn.proj.bias', 'image_encoder.trunk.blocks.8.attn.qkv.bias', 'image_encoder.trunk.blocks.11.mlp.layers.0.bias', 'image_encoder.trunk.blocks.4.mlp.layers.0.bias', 'sam_prompt_encoder.mask_downscaling.1.bias', 'image_encoder.trunk.blocks.3.mlp.layers.0.bias', 'memory_attention.layers.0.linear2.bias', 'sam_mask_decoder.output_hypernetworks_mlps.1.layers.0.bias', 'image_encoder.trunk.blocks.7.attn.qkv.bias', 'image_encoder.trunk.blocks.10.norm2.bias', 'memory_attention.layers.0.linear1.bias', 'memory_attention.layers.1.norm3.bias', 'sam_mask_decoder.transformer.layers.0.mlp.layers.0.bias', 'image_encoder.trunk.blocks.6.attn.qkv.bias', 'mask_downsample.bias', 'image_encoder.trunk.blocks.3.proj.bias', 'memory_encoder.fuser.layers.1.pwconv2.bias', 'image_encoder.trunk.blocks.7.mlp.layers.0.bias', 'memory_attention.layers.3.norm1.bias', 'image_encoder.trunk.blocks.1.mlp.layers.0.bias', 'memory_attention.layers.3.cross_attn_image.k_proj.bias', 'sam_mask_decoder.output_hypernetworks_mlps.3.layers.2.bias', 'image_encoder.trunk.blocks.11.mlp.layers.1.bias', 'image_encoder.trunk.patch_embed.proj.bias', 'image_encoder.trunk.blocks.2.mlp.layers.0.bias', 'image_encoder.trunk.blocks.8.norm2.bias', 'obj_ptr_proj.layers.0.bias', 'memory_encoder.fuser.layers.0.pwconv1.bias', 'sam_mask_decoder.iou_prediction_head.layers.0.bias', 'image_encoder.trunk.blocks.9.mlp.layers.1.bias', 'sam_mask_decoder.output_hypernetworks_mlps.0.layers.1.bias', 'sam_mask_decoder.transformer.layers.1.norm3.bias', 'memory_attention.layers.2.cross_attn_image.k_proj.bias'}
+INFO 2025-11-14 09:41:22,160 optimizer.py: 220: Matches for module_cls_name [torch.nn.LayerNorm]: {'image_encoder.trunk.blocks.1.norm2.bias', 'memory_attention.layers.3.norm2.bias', 'memory_attention.layers.0.norm2.weight', 'image_encoder.trunk.blocks.4.norm2.weight', 'image_encoder.trunk.blocks.3.norm1.weight', 'memory_attention.layers.1.norm2.bias', 'sam_mask_decoder.transformer.layers.0.norm1.weight', 'image_encoder.trunk.blocks.6.norm1.bias', 'memory_attention.layers.3.norm1.weight', 'memory_attention.layers.2.norm1.weight', 'image_encoder.trunk.blocks.9.norm1.bias', 'memory_attention.layers.1.norm1.bias', 'image_encoder.trunk.blocks.1.norm1.bias', 'image_encoder.trunk.blocks.9.norm1.weight', 'image_encoder.trunk.blocks.5.norm2.bias', 'image_encoder.trunk.blocks.7.norm2.weight', 'sam_mask_decoder.transformer.layers.0.norm3.bias', 'sam_mask_decoder.transformer.layers.1.norm1.weight', 'sam_mask_decoder.transformer.layers.0.norm3.weight', 'image_encoder.trunk.blocks.5.norm1.weight', 'memory_attention.layers.0.norm2.bias', 'image_encoder.trunk.blocks.9.norm2.weight', 'sam_mask_decoder.transformer.layers.0.norm2.bias', 'image_encoder.trunk.blocks.2.norm1.bias', 'image_encoder.trunk.blocks.1.norm2.weight', 'memory_attention.layers.3.norm3.bias', 'memory_attention.layers.2.norm1.bias', 'image_encoder.trunk.blocks.2.norm2.weight', 'memory_attention.layers.2.norm3.bias', 'sam_mask_decoder.transformer.layers.0.norm2.weight', 'sam_mask_decoder.transformer.layers.1.norm4.bias', 'image_encoder.trunk.blocks.4.norm1.bias', 'image_encoder.trunk.blocks.0.norm2.weight', 'memory_attention.norm.bias', 'image_encoder.trunk.blocks.8.norm1.weight', 'memory_attention.layers.0.norm1.weight', 'image_encoder.trunk.blocks.3.norm2.weight', 'image_encoder.trunk.blocks.11.norm2.bias', 'image_encoder.trunk.blocks.5.norm2.weight', 'image_encoder.trunk.blocks.7.norm1.weight', 'memory_attention.layers.2.norm2.weight', 'image_encoder.trunk.blocks.4.norm1.weight', 'image_encoder.trunk.blocks.10.norm2.weight', 'image_encoder.trunk.blocks.3.norm1.bias', 'image_encoder.trunk.blocks.1.norm1.weight', 'image_encoder.trunk.blocks.9.norm2.bias', 'memory_attention.layers.2.norm3.weight', 'memory_attention.layers.2.norm2.bias', 'memory_attention.layers.1.norm3.weight', 'image_encoder.trunk.blocks.11.norm1.weight', 'image_encoder.trunk.blocks.10.norm1.weight', 'image_encoder.trunk.blocks.0.norm2.bias', 'image_encoder.trunk.blocks.2.norm2.bias', 'image_encoder.trunk.blocks.6.norm2.bias', 'image_encoder.trunk.blocks.8.norm1.bias', 'memory_attention.layers.3.norm3.weight', 'sam_mask_decoder.transformer.layers.1.norm2.bias', 'image_encoder.trunk.blocks.2.norm1.weight', 'sam_mask_decoder.transformer.norm_final_attn.weight', 'memory_attention.layers.0.norm3.weight', 'memory_attention.layers.0.norm1.bias', 'memory_attention.layers.0.norm3.bias', 'sam_mask_decoder.transformer.layers.1.norm3.weight', 'image_encoder.trunk.blocks.5.norm1.bias', 'image_encoder.trunk.blocks.10.norm1.bias', 'image_encoder.trunk.blocks.0.norm1.bias', 'image_encoder.trunk.blocks.6.norm1.weight', 'sam_mask_decoder.transformer.layers.1.norm1.bias', 'sam_mask_decoder.transformer.layers.0.norm1.bias', 'sam_mask_decoder.transformer.norm_final_attn.bias', 'image_encoder.trunk.blocks.7.norm1.bias', 'image_encoder.trunk.blocks.11.norm1.bias', 'sam_mask_decoder.transformer.layers.1.norm4.weight', 'sam_mask_decoder.transformer.layers.0.norm4.bias', 'memory_attention.layers.1.norm1.weight', 'image_encoder.trunk.blocks.0.norm1.weight', 'image_encoder.trunk.blocks.7.norm2.bias', 'memory_attention.layers.3.norm2.weight', 'image_encoder.trunk.blocks.4.norm2.bias', 'image_encoder.trunk.blocks.3.norm2.bias', 'image_encoder.trunk.blocks.6.norm2.weight', 'memory_attention.norm.weight', 'memory_attention.layers.1.norm2.weight', 'image_encoder.trunk.blocks.11.norm2.weight', 'image_encoder.trunk.blocks.10.norm2.bias', 'image_encoder.trunk.blocks.8.norm2.weight', 'memory_attention.layers.1.norm3.bias', 'sam_mask_decoder.transformer.layers.1.norm2.weight', 'memory_attention.layers.3.norm1.bias', 'sam_mask_decoder.transformer.layers.0.norm4.weight', 'image_encoder.trunk.blocks.8.norm2.bias', 'sam_mask_decoder.transformer.layers.1.norm3.bias'} 
+INFO 2025-11-14 09:41:23,041 sam2_datasets.py: 125: Dataset mixing probabilities: [1.0]
+INFO 2025-11-14 09:41:23,141 trainer.py: 417: Loading pretrained checkpoint from {'_partial_': True, '_target_': 'training.utils.checkpoint_utils.load_state_dict_into_model', 'strict': True, 'ignore_unexpected_keys': None, 'ignore_missing_keys': None, 'state_dict': {'_target_': 'training.utils.checkpoint_utils.load_checkpoint_and_apply_kernels', 'checkpoint_path': 'checkpoints/sam2.1_hiera_tiny.pt', 'ckpt_state_dict_keys': ['model']}}
+INFO 2025-11-14 09:41:37,661 train_utils.py: 278: Train Epoch: [0][0/3] | Batch Time: 14.31 (14.31) | Data Time: 8.89 (8.89) | Mem (GB): 11.00 (11.00/11.00) | Time Elapsed: 00d 00h 00m | Losses/train_all_loss: 9.16e+00 (9.16e+00)
+INFO 2025-11-14 09:41:41,234 trainer.py: 955: Estimated time remaining: 00d 00h 20m
+INFO 2025-11-14 09:41:41,235 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:41:41,235 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 10.75093444188436, 'Losses/train_all_loss_mask': 0.0655889358992378, 'Losses/train_all_loss_dice': 5.898290316263835, 'Losses/train_all_loss_iou': 1.6824703713258107, 'Losses/train_all_loss_class': 1.8583953479925792, 'Losses/train_all_core_loss': 10.75093444188436, 'Trainer/where': 0.008888888888888889, 'Trainer/epoch': 0, 'Trainer/steps_train': 3}
+INFO 2025-11-14 09:41:51,667 train_utils.py: 278: Train Epoch: [1][0/3] | Batch Time: 9.77 (9.77) | Data Time: 8.54 (8.54) | Mem (GB): 11.00 (11.00/11.00) | Time Elapsed: 00d 00h 00m | Losses/train_all_loss: 5.82e+00 (5.82e+00)
+INFO 2025-11-14 09:41:55,447 trainer.py: 955: Estimated time remaining: 00d 00h 14m
+INFO 2025-11-14 09:41:55,447 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:41:55,448 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 10.278795083363852, 'Losses/train_all_loss_mask': 0.11796095718940099, 'Losses/train_all_loss_dice': 5.958411614100139, 'Losses/train_all_loss_iou': 1.4648935198783875, 'Losses/train_all_loss_class': 0.4962703293422237, 'Losses/train_all_core_loss': 10.278795083363852, 'Trainer/where': 0.02222222222222222, 'Trainer/epoch': 1, 'Trainer/steps_train': 6}
+INFO 2025-11-14 09:42:06,237 train_utils.py: 278: Train Epoch: [2][0/3] | Batch Time: 10.12 (10.12) | Data Time: 8.31 (8.31) | Mem (GB): 13.00 (13.00/13.00) | Time Elapsed: 00d 00h 00m | Losses/train_all_loss: 1.58e+01 (1.58e+01)
+INFO 2025-11-14 09:42:09,226 trainer.py: 955: Estimated time remaining: 00d 00h 13m
+INFO 2025-11-14 09:42:09,227 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:42:09,227 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 8.602727572123209, 'Losses/train_all_loss_mask': 0.037986657271782555, 'Losses/train_all_loss_dice': 6.489596684773763, 'Losses/train_all_loss_iou': 1.3459449609120686, 'Losses/train_all_loss_class': 0.007452879411478837, 'Losses/train_all_core_loss': 8.602727572123209, 'Trainer/where': 0.035555555555555556, 'Trainer/epoch': 2, 'Trainer/steps_train': 9}
+INFO 2025-11-14 09:42:19,433 train_utils.py: 278: Train Epoch: [3][0/3] | Batch Time: 9.52 (9.52) | Data Time: 8.40 (8.40) | Mem (GB): 12.00 (12.00/12.00) | Time Elapsed: 00d 00h 00m | Losses/train_all_loss: 6.03e+00 (6.03e+00)
+INFO 2025-11-14 09:42:22,972 trainer.py: 955: Estimated time remaining: 00d 00h 13m
+INFO 2025-11-14 09:42:22,973 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:42:22,973 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 11.87139638264974, 'Losses/train_all_loss_mask': 0.09192063348988692, 'Losses/train_all_loss_dice': 8.450701713562012, 'Losses/train_all_loss_iou': 1.5135722160339355, 'Losses/train_all_loss_class': 0.0687097708384196, 'Losses/train_all_core_loss': 11.87139638264974, 'Trainer/where': 0.048888888888888885, 'Trainer/epoch': 3, 'Trainer/steps_train': 12}
+INFO 2025-11-14 09:42:33,029 train_utils.py: 278: Train Epoch: [4][0/3] | Batch Time: 9.27 (9.27) | Data Time: 8.11 (8.11) | Mem (GB): 10.00 (10.00/10.00) | Time Elapsed: 00d 00h 01m | Losses/train_all_loss: 5.62e+00 (5.62e+00)
+INFO 2025-11-14 09:42:36,062 trainer.py: 955: Estimated time remaining: 00d 00h 12m
+INFO 2025-11-14 09:42:36,062 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:42:36,062 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 5.603687763214111, 'Losses/train_all_loss_mask': 0.02632330171763897, 'Losses/train_all_loss_dice': 4.3803683916727705, 'Losses/train_all_loss_iou': 0.6832156181335449, 'Losses/train_all_loss_class': 0.013637883588671684, 'Losses/train_all_core_loss': 5.603687763214111, 'Trainer/where': 0.06222222222222223, 'Trainer/epoch': 4, 'Trainer/steps_train': 15}
+INFO 2025-11-14 09:42:46,492 train_utils.py: 278: Train Epoch: [5][0/3] | Batch Time: 9.76 (9.76) | Data Time: 8.26 (8.26) | Mem (GB): 12.00 (12.00/12.00) | Time Elapsed: 00d 00h 01m | Losses/train_all_loss: 1.18e+01 (1.18e+01)
+INFO 2025-11-14 09:42:49,956 trainer.py: 955: Estimated time remaining: 00d 00h 13m
+INFO 2025-11-14 09:42:49,957 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:42:49,957 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 9.969044208526611, 'Losses/train_all_loss_mask': 0.053652323161562286, 'Losses/train_all_loss_dice': 7.026363372802734, 'Losses/train_all_loss_iou': 1.4691519737243652, 'Losses/train_all_loss_class': 0.40048247191589326, 'Losses/train_all_core_loss': 9.969044208526611, 'Trainer/where': 0.07555555555555556, 'Trainer/epoch': 5, 'Trainer/steps_train': 18}
+INFO 2025-11-14 09:43:00,599 train_utils.py: 278: Train Epoch: [6][0/3] | Batch Time: 9.97 (9.97) | Data Time: 8.80 (8.80) | Mem (GB): 10.00 (10.00/10.00) | Time Elapsed: 00d 00h 01m | Losses/train_all_loss: 4.43e+00 (4.43e+00)
+INFO 2025-11-14 09:43:03,869 trainer.py: 955: Estimated time remaining: 00d 00h 13m
+INFO 2025-11-14 09:43:03,869 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:43:03,869 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 6.954029083251953, 'Losses/train_all_loss_mask': 0.027561796829104424, 'Losses/train_all_loss_dice': 5.276735544204712, 'Losses/train_all_loss_iou': 0.9553459882736206, 'Losses/train_all_loss_class': 0.1707116699932764, 'Losses/train_all_core_loss': 6.954029083251953, 'Trainer/where': 0.08888888888888889, 'Trainer/epoch': 6, 'Trainer/steps_train': 21}
+INFO 2025-11-14 09:43:14,546 train_utils.py: 278: Train Epoch: [7][0/3] | Batch Time: 9.98 (9.98) | Data Time: 8.22 (8.22) | Mem (GB): 12.00 (12.00/12.00) | Time Elapsed: 00d 00h 01m | Losses/train_all_loss: 1.48e+01 (1.48e+01)
+INFO 2025-11-14 09:43:17,598 trainer.py: 955: Estimated time remaining: 00d 00h 12m
+INFO 2025-11-14 09:43:17,599 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:43:17,599 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 8.180819352467855, 'Losses/train_all_loss_mask': 0.037698881700634956, 'Losses/train_all_loss_dice': 5.882916609446208, 'Losses/train_all_loss_iou': 1.3643978635470073, 'Losses/train_all_loss_class': 0.17952746517645815, 'Losses/train_all_core_loss': 8.180819352467855, 'Trainer/where': 0.10222222222222223, 'Trainer/epoch': 7, 'Trainer/steps_train': 24}
+INFO 2025-11-14 09:43:28,079 train_utils.py: 278: Train Epoch: [8][0/3] | Batch Time: 9.80 (9.80) | Data Time: 8.32 (8.32) | Mem (GB): 12.00 (12.00/12.00) | Time Elapsed: 00d 00h 02m | Losses/train_all_loss: 1.37e+01 (1.37e+01)
+INFO 2025-11-14 09:43:31,602 trainer.py: 955: Estimated time remaining: 00d 00h 13m
+INFO 2025-11-14 09:43:31,602 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:43:31,602 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 11.945156733194986, 'Losses/train_all_loss_mask': 0.09016805235296488, 'Losses/train_all_loss_dice': 8.59625275929769, 'Losses/train_all_loss_iou': 1.4649384021759033, 'Losses/train_all_loss_class': 0.08060444612056017, 'Losses/train_all_core_loss': 11.945156733194986, 'Trainer/where': 0.11555555555555555, 'Trainer/epoch': 8, 'Trainer/steps_train': 27}
+INFO 2025-11-14 09:43:42,298 train_utils.py: 278: Train Epoch: [9][0/3] | Batch Time: 10.03 (10.03) | Data Time: 8.27 (8.27) | Mem (GB): 12.00 (12.00/12.00) | Time Elapsed: 00d 00h 02m | Losses/train_all_loss: 1.57e+01 (1.57e+01)
+INFO 2025-11-14 09:43:46,056 trainer.py: 955: Estimated time remaining: 00d 00h 13m
+INFO 2025-11-14 09:43:46,056 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:43:46,057 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 13.604902903238932, 'Losses/train_all_loss_mask': 0.09022857745488484, 'Losses/train_all_loss_dice': 9.52233362197876, 'Losses/train_all_loss_iou': 2.256776054700216, 'Losses/train_all_loss_class': 0.0212219194509089, 'Losses/train_all_core_loss': 13.604902903238932, 'Trainer/where': 0.1288888888888889, 'Trainer/epoch': 9, 'Trainer/steps_train': 30}
+INFO 2025-11-14 09:43:56,644 train_utils.py: 278: Train Epoch: [10][0/3] | Batch Time: 9.45 (9.45) | Data Time: 8.31 (8.31) | Mem (GB): 12.00 (12.00/12.00) | Time Elapsed: 00d 00h 02m | Losses/train_all_loss: 6.80e+00 (6.80e+00)
+INFO 2025-11-14 09:44:00,142 trainer.py: 955: Estimated time remaining: 00d 00h 12m
+INFO 2025-11-14 09:44:00,143 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:44:00,143 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 9.028468449910482, 'Losses/train_all_loss_mask': 0.04222785929838816, 'Losses/train_all_loss_dice': 6.673846801122029, 'Losses/train_all_loss_iou': 1.015934983889262, 'Losses/train_all_loss_class': 0.49412945355288684, 'Losses/train_all_core_loss': 9.028468449910482, 'Trainer/where': 0.14222222222222222, 'Trainer/epoch': 10, 'Trainer/steps_train': 33}
+INFO 2025-11-14 09:44:10,847 train_utils.py: 278: Train Epoch: [11][0/3] | Batch Time: 9.94 (9.94) | Data Time: 8.68 (8.68) | Mem (GB): 9.00 (9.00/9.00) | Time Elapsed: 00d 00h 02m | Losses/train_all_loss: 7.17e+00 (7.17e+00)
+INFO 2025-11-14 09:44:14,341 trainer.py: 955: Estimated time remaining: 00d 00h 12m
+INFO 2025-11-14 09:44:14,341 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:44:14,341 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 8.630355834960938, 'Losses/train_all_loss_mask': 0.04750627807031075, 'Losses/train_all_loss_dice': 6.295411268870036, 'Losses/train_all_loss_iou': 1.3837331533432007, 'Losses/train_all_loss_class': 0.0010859233637650807, 'Losses/train_all_core_loss': 8.630355834960938, 'Trainer/where': 0.15555555555555556, 'Trainer/epoch': 11, 'Trainer/steps_train': 36}
+INFO 2025-11-14 09:44:24,401 train_utils.py: 278: Train Epoch: [12][0/3] | Batch Time: 9.40 (9.40) | Data Time: 8.31 (8.31) | Mem (GB): 10.00 (10.00/10.00) | Time Elapsed: 00d 00h 03m | Losses/train_all_loss: 5.39e+00 (5.39e+00)
+INFO 2025-11-14 09:44:28,364 trainer.py: 955: Estimated time remaining: 00d 00h 12m
+INFO 2025-11-14 09:44:28,364 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:44:28,364 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 17.03416935602824, 'Losses/train_all_loss_mask': 0.05428821469346682, 'Losses/train_all_loss_dice': 8.886420726776123, 'Losses/train_all_loss_iou': 1.7381757100423176, 'Losses/train_all_loss_class': 5.323807625100017, 'Losses/train_all_core_loss': 17.03416935602824, 'Trainer/where': 0.1688888888888889, 'Trainer/epoch': 12, 'Trainer/steps_train': 39}
+INFO 2025-11-14 09:44:38,388 train_utils.py: 278: Train Epoch: [13][0/3] | Batch Time: 9.37 (9.37) | Data Time: 8.30 (8.30) | Mem (GB): 11.00 (11.00/11.00) | Time Elapsed: 00d 00h 03m | Losses/train_all_loss: 4.49e+00 (4.49e+00)
+INFO 2025-11-14 09:44:41,333 trainer.py: 955: Estimated time remaining: 00d 00h 11m
+INFO 2025-11-14 09:44:41,333 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:44:41,334 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 4.369318803151448, 'Losses/train_all_loss_mask': 0.020203315342466038, 'Losses/train_all_loss_dice': 3.288379192352295, 'Losses/train_all_loss_iou': 0.6734882593154907, 'Losses/train_all_loss_class': 0.0033851350308395922, 'Losses/train_all_core_loss': 4.369318803151448, 'Trainer/where': 0.1822222222222222, 'Trainer/epoch': 13, 'Trainer/steps_train': 42}
+INFO 2025-11-14 09:44:51,539 train_utils.py: 278: Train Epoch: [14][0/3] | Batch Time: 9.54 (9.54) | Data Time: 8.32 (8.32) | Mem (GB): 11.00 (11.00/11.00) | Time Elapsed: 00d 00h 03m | Losses/train_all_loss: 5.26e+00 (5.26e+00)
+INFO 2025-11-14 09:44:54,537 trainer.py: 955: Estimated time remaining: 00d 00h 11m
+INFO 2025-11-14 09:44:54,537 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:44:54,537 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 6.908346494038899, 'Losses/train_all_loss_mask': 0.012569273201127848, 'Losses/train_all_loss_dice': 2.9224385420481362, 'Losses/train_all_loss_iou': 0.6338954865932465, 'Losses/train_all_loss_class': 3.1006272633870444, 'Losses/train_all_core_loss': 6.908346494038899, 'Trainer/where': 0.19555555555555554, 'Trainer/epoch': 14, 'Trainer/steps_train': 45}
+INFO 2025-11-14 09:45:05,297 train_utils.py: 278: Train Epoch: [15][0/3] | Batch Time: 10.09 (10.09) | Data Time: 8.33 (8.33) | Mem (GB): 13.00 (13.00/13.00) | Time Elapsed: 00d 00h 03m | Losses/train_all_loss: 1.35e+01 (1.35e+01)
+INFO 2025-11-14 09:45:08,620 trainer.py: 955: Estimated time remaining: 00d 00h 11m
+INFO 2025-11-14 09:45:08,620 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:45:08,620 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 8.778339385986328, 'Losses/train_all_loss_mask': 0.033463933815558754, 'Losses/train_all_loss_dice': 5.445890744527181, 'Losses/train_all_loss_iou': 1.2320791681607564, 'Losses/train_all_loss_class': 1.4310910093287628, 'Losses/train_all_core_loss': 8.778339385986328, 'Trainer/where': 0.20888888888888887, 'Trainer/epoch': 15, 'Trainer/steps_train': 48}
+INFO 2025-11-14 09:45:19,361 train_utils.py: 278: Train Epoch: [16][0/3] | Batch Time: 10.04 (10.04) | Data Time: 8.86 (8.86) | Mem (GB): 11.00 (11.00/11.00) | Time Elapsed: 00d 00h 03m | Losses/train_all_loss: 4.46e+00 (4.46e+00)
+INFO 2025-11-14 09:45:23,178 trainer.py: 955: Estimated time remaining: 00d 00h 12m
+INFO 2025-11-14 09:45:23,178 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:45:23,179 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 10.47699769337972, 'Losses/train_all_loss_mask': 0.05497457211216291, 'Losses/train_all_loss_dice': 7.508966684341431, 'Losses/train_all_loss_iou': 1.556219220161438, 'Losses/train_all_loss_class': 0.3123210867245992, 'Losses/train_all_core_loss': 10.47699769337972, 'Trainer/where': 0.22222222222222224, 'Trainer/epoch': 16, 'Trainer/steps_train': 51}
+INFO 2025-11-14 09:45:33,649 train_utils.py: 278: Train Epoch: [17][0/3] | Batch Time: 9.82 (9.82) | Data Time: 8.15 (8.15) | Mem (GB): 13.00 (13.00/13.00) | Time Elapsed: 00d 00h 04m | Losses/train_all_loss: 1.23e+01 (1.23e+01)
+INFO 2025-11-14 09:45:37,025 trainer.py: 955: Estimated time remaining: 00d 00h 11m
+INFO 2025-11-14 09:45:37,025 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:45:37,026 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 11.021270434061686, 'Losses/train_all_loss_mask': 0.06186667953928312, 'Losses/train_all_loss_dice': 7.661919116973877, 'Losses/train_all_loss_iou': 1.9717841148376465, 'Losses/train_all_loss_class': 0.15023360401391983, 'Losses/train_all_core_loss': 11.021270434061686, 'Trainer/where': 0.23555555555555557, 'Trainer/epoch': 17, 'Trainer/steps_train': 54}
+INFO 2025-11-14 09:45:46,954 train_utils.py: 278: Train Epoch: [18][0/3] | Batch Time: 9.28 (9.28) | Data Time: 8.05 (8.05) | Mem (GB): 11.00 (11.00/11.00) | Time Elapsed: 00d 00h 04m | Losses/train_all_loss: 3.03e+00 (3.03e+00)
+INFO 2025-11-14 09:45:50,375 trainer.py: 955: Estimated time remaining: 00d 00h 10m
+INFO 2025-11-14 09:45:50,376 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:45:50,376 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 7.123981475830078, 'Losses/train_all_loss_mask': 0.0340622840449214, 'Losses/train_all_loss_dice': 5.0059494972229, 'Losses/train_all_loss_iou': 1.1665144264698029, 'Losses/train_all_loss_class': 0.2702719767888387, 'Losses/train_all_core_loss': 7.123981475830078, 'Trainer/where': 0.2488888888888889, 'Trainer/epoch': 18, 'Trainer/steps_train': 57}
+INFO 2025-11-14 09:46:00,161 train_utils.py: 278: Train Epoch: [19][0/3] | Batch Time: 9.15 (9.15) | Data Time: 8.00 (8.00) | Mem (GB): 11.00 (11.00/11.00) | Time Elapsed: 00d 00h 04m | Losses/train_all_loss: 3.33e+00 (3.33e+00)
+INFO 2025-11-14 09:46:03,988 trainer.py: 955: Estimated time remaining: 00d 00h 10m
+INFO 2025-11-14 09:46:03,988 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:46:03,988 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 11.72652276357015, 'Losses/train_all_loss_mask': 0.06813238219668467, 'Losses/train_all_loss_dice': 8.77857756614685, 'Losses/train_all_loss_iou': 1.3290656606356304, 'Losses/train_all_loss_class': 0.25623225917418796, 'Losses/train_all_core_loss': 11.72652276357015, 'Trainer/where': 0.26222222222222225, 'Trainer/epoch': 19, 'Trainer/steps_train': 60}
+INFO 2025-11-14 09:46:14,400 train_utils.py: 278: Train Epoch: [20][0/3] | Batch Time: 9.34 (9.34) | Data Time: 8.20 (8.20) | Mem (GB): 11.00 (11.00/11.00) | Time Elapsed: 00d 00h 04m | Losses/train_all_loss: 4.38e+00 (4.38e+00)
+INFO 2025-11-14 09:46:17,421 trainer.py: 955: Estimated time remaining: 00d 00h 09m
+INFO 2025-11-14 09:46:17,422 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:46:17,422 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 5.503748099009196, 'Losses/train_all_loss_mask': 0.01735788056006034, 'Losses/train_all_loss_dice': 3.6138854026794434, 'Losses/train_all_loss_iou': 0.6394492189089457, 'Losses/train_all_loss_class': 0.9032559680442015, 'Losses/train_all_core_loss': 5.503748099009196, 'Trainer/where': 0.27555555555555555, 'Trainer/epoch': 20, 'Trainer/steps_train': 63}
+INFO 2025-11-14 09:46:27,121 train_utils.py: 278: Train Epoch: [21][0/3] | Batch Time: 9.08 (9.08) | Data Time: 7.90 (7.90) | Mem (GB): 10.00 (10.00/10.00) | Time Elapsed: 00d 00h 05m | Losses/train_all_loss: 5.47e+00 (5.47e+00)
+INFO 2025-11-14 09:46:30,469 trainer.py: 955: Estimated time remaining: 00d 00h 09m
+INFO 2025-11-14 09:46:30,469 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:46:30,470 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 7.826787153879802, 'Losses/train_all_loss_mask': 0.027061210945248604, 'Losses/train_all_loss_dice': 5.6731471220652265, 'Losses/train_all_loss_iou': 0.9154181182384491, 'Losses/train_all_loss_class': 0.6969982714702686, 'Losses/train_all_core_loss': 7.826787153879802, 'Trainer/where': 0.2888888888888889, 'Trainer/epoch': 21, 'Trainer/steps_train': 66}
+INFO 2025-11-14 09:46:40,357 train_utils.py: 278: Train Epoch: [22][0/3] | Batch Time: 9.26 (9.26) | Data Time: 8.05 (8.05) | Mem (GB): 10.00 (10.00/10.00) | Time Elapsed: 00d 00h 05m | Losses/train_all_loss: 6.08e+00 (6.08e+00)
+INFO 2025-11-14 09:46:43,148 trainer.py: 955: Estimated time remaining: 00d 00h 09m
+INFO 2025-11-14 09:46:43,148 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:46:43,149 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 4.830886522928874, 'Losses/train_all_loss_mask': 0.02067314988623063, 'Losses/train_all_loss_dice': 3.863998810450236, 'Losses/train_all_loss_iou': 0.5203102231025696, 'Losses/train_all_loss_class': 0.03311445106131335, 'Losses/train_all_core_loss': 4.830886522928874, 'Trainer/where': 0.3022222222222222, 'Trainer/epoch': 22, 'Trainer/steps_train': 69}
+INFO 2025-11-14 09:46:52,941 train_utils.py: 278: Train Epoch: [23][0/3] | Batch Time: 9.15 (9.15) | Data Time: 7.92 (7.92) | Mem (GB): 12.00 (12.00/12.00) | Time Elapsed: 00d 00h 05m | Losses/train_all_loss: 5.27e+00 (5.27e+00)
+INFO 2025-11-14 09:46:55,889 trainer.py: 955: Estimated time remaining: 00d 00h 09m
+INFO 2025-11-14 09:46:55,890 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:46:55,890 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 5.069240729014079, 'Losses/train_all_loss_mask': 0.02069383921722571, 'Losses/train_all_loss_dice': 4.032457669576009, 'Losses/train_all_loss_iou': 0.5944165587425232, 'Losses/train_all_loss_class': 0.028489557870974142, 'Losses/train_all_core_loss': 5.069240729014079, 'Trainer/where': 0.3155555555555556, 'Trainer/epoch': 23, 'Trainer/steps_train': 72}
+INFO 2025-11-14 09:47:06,456 train_utils.py: 278: Train Epoch: [24][0/3] | Batch Time: 9.93 (9.93) | Data Time: 8.30 (8.30) | Mem (GB): 13.00 (13.00/13.00) | Time Elapsed: 00d 00h 05m | Losses/train_all_loss: 1.23e+01 (1.23e+01)
+INFO 2025-11-14 09:47:10,419 trainer.py: 955: Estimated time remaining: 00d 00h 10m
+INFO 2025-11-14 09:47:10,420 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:47:10,420 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 15.985517183939615, 'Losses/train_all_loss_mask': 0.1145531286795934, 'Losses/train_all_loss_dice': 11.832701683044434, 'Losses/train_all_loss_iou': 1.844683289527893, 'Losses/train_all_loss_class': 0.017069689463824034, 'Losses/train_all_core_loss': 15.985517183939615, 'Trainer/where': 0.3288888888888889, 'Trainer/epoch': 24, 'Trainer/steps_train': 75}
+INFO 2025-11-14 09:47:20,519 train_utils.py: 278: Train Epoch: [25][0/3] | Batch Time: 9.47 (9.47) | Data Time: 8.03 (8.03) | Mem (GB): 11.00 (11.00/11.00) | Time Elapsed: 00d 00h 05m | Losses/train_all_loss: 1.03e+01 (1.03e+01)
+INFO 2025-11-14 09:47:23,386 trainer.py: 955: Estimated time remaining: 00d 00h 08m
+INFO 2025-11-14 09:47:23,387 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:47:23,387 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 6.355471849441528, 'Losses/train_all_loss_mask': 0.03243120821813742, 'Losses/train_all_loss_dice': 4.615990877151489, 'Losses/train_all_loss_iou': 0.707493523756663, 'Losses/train_all_loss_class': 0.3833635460274915, 'Losses/train_all_core_loss': 6.355471849441528, 'Trainer/where': 0.34222222222222226, 'Trainer/epoch': 25, 'Trainer/steps_train': 78}
+INFO 2025-11-14 09:47:33,101 train_utils.py: 278: Train Epoch: [26][0/3] | Batch Time: 9.08 (9.08) | Data Time: 8.01 (8.01) | Mem (GB): 11.00 (11.00/11.00) | Time Elapsed: 00d 00h 06m | Losses/train_all_loss: 4.63e+00 (4.63e+00)
+INFO 2025-11-14 09:47:36,478 trainer.py: 955: Estimated time remaining: 00d 00h 08m
+INFO 2025-11-14 09:47:36,479 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:47:36,479 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 7.594957669576009, 'Losses/train_all_loss_mask': 0.023868327649931114, 'Losses/train_all_loss_dice': 5.698576211929321, 'Losses/train_all_loss_iou': 1.4104964832464855, 'Losses/train_all_loss_class': 0.008518829825334251, 'Losses/train_all_core_loss': 7.594957669576009, 'Trainer/where': 0.35555555555555557, 'Trainer/epoch': 26, 'Trainer/steps_train': 81}
+INFO 2025-11-14 09:47:46,784 train_utils.py: 278: Train Epoch: [27][0/3] | Batch Time: 9.65 (9.65) | Data Time: 8.15 (8.15) | Mem (GB): 12.00 (12.00/12.00) | Time Elapsed: 00d 00h 06m | Losses/train_all_loss: 1.07e+01 (1.07e+01)
+INFO 2025-11-14 09:47:49,689 trainer.py: 955: Estimated time remaining: 00d 00h 08m
+INFO 2025-11-14 09:47:49,689 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:47:49,689 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 6.686433394749959, 'Losses/train_all_loss_mask': 0.025717453720668953, 'Losses/train_all_loss_dice': 5.0795009930928545, 'Losses/train_all_loss_iou': 0.843794067700704, 'Losses/train_all_loss_class': 0.24878885205059, 'Losses/train_all_core_loss': 6.686433394749959, 'Trainer/where': 0.3688888888888889, 'Trainer/epoch': 27, 'Trainer/steps_train': 84}
+INFO 2025-11-14 09:47:59,984 train_utils.py: 278: Train Epoch: [28][0/3] | Batch Time: 9.66 (9.66) | Data Time: 8.00 (8.00) | Mem (GB): 13.00 (13.00/13.00) | Time Elapsed: 00d 00h 06m | Losses/train_all_loss: 2.35e+01 (2.35e+01)
+INFO 2025-11-14 09:48:03,072 trainer.py: 955: Estimated time remaining: 00d 00h 08m
+INFO 2025-11-14 09:48:03,073 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:48:03,073 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 12.724008560180664, 'Losses/train_all_loss_mask': 0.2560742860659957, 'Losses/train_all_loss_dice': 5.74698003133138, 'Losses/train_all_loss_iou': 1.4268807768821716, 'Losses/train_all_loss_class': 0.42866253402704996, 'Losses/train_all_core_loss': 12.724008560180664, 'Trainer/where': 0.38222222222222224, 'Trainer/epoch': 28, 'Trainer/steps_train': 87}
+INFO 2025-11-14 09:48:12,720 train_utils.py: 278: Train Epoch: [29][0/3] | Batch Time: 9.02 (9.02) | Data Time: 7.90 (7.90) | Mem (GB): 12.00 (12.00/12.00) | Time Elapsed: 00d 00h 06m | Losses/train_all_loss: 2.45e+01 (2.45e+01)
+INFO 2025-11-14 09:48:16,515 trainer.py: 955: Estimated time remaining: 00d 00h 08m
+INFO 2025-11-14 09:48:16,515 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:48:16,515 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 16.564319610595703, 'Losses/train_all_loss_mask': 0.033961144275963306, 'Losses/train_all_loss_dice': 7.005710204442342, 'Losses/train_all_loss_iou': 1.6467812657356262, 'Losses/train_all_loss_class': 7.232605533519139, 'Losses/train_all_core_loss': 16.564319610595703, 'Trainer/where': 0.39555555555555555, 'Trainer/epoch': 29, 'Trainer/steps_train': 90}
+INFO 2025-11-14 09:48:27,129 train_utils.py: 278: Train Epoch: [30][0/3] | Batch Time: 9.52 (9.52) | Data Time: 8.25 (8.25) | Mem (GB): 11.00 (11.00/11.00) | Time Elapsed: 00d 00h 07m | Losses/train_all_loss: 3.78e+00 (3.78e+00)
+INFO 2025-11-14 09:48:30,450 trainer.py: 955: Estimated time remaining: 00d 00h 08m
+INFO 2025-11-14 09:48:30,451 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:48:30,451 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 7.31143840154012, 'Losses/train_all_loss_mask': 0.03516635919610659, 'Losses/train_all_loss_dice': 5.700489203135173, 'Losses/train_all_loss_iou': 0.9036839703718821, 'Losses/train_all_loss_class': 0.003938193200156093, 'Losses/train_all_core_loss': 7.31143840154012, 'Trainer/where': 0.4088888888888889, 'Trainer/epoch': 30, 'Trainer/steps_train': 93}
+INFO 2025-11-14 09:48:40,097 train_utils.py: 278: Train Epoch: [31][0/3] | Batch Time: 9.03 (9.03) | Data Time: 7.96 (7.96) | Mem (GB): 10.00 (10.00/10.00) | Time Elapsed: 00d 00h 07m | Losses/train_all_loss: 4.24e+00 (4.24e+00)
+INFO 2025-11-14 09:48:43,479 trainer.py: 955: Estimated time remaining: 00d 00h 07m
+INFO 2025-11-14 09:48:43,480 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:48:43,480 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 12.585165023803711, 'Losses/train_all_loss_mask': 0.04856718424707651, 'Losses/train_all_loss_dice': 4.788432439168294, 'Losses/train_all_loss_iou': 0.7312683661778768, 'Losses/train_all_loss_class': 6.0941203366965055, 'Losses/train_all_core_loss': 12.585165023803711, 'Trainer/where': 0.4222222222222222, 'Trainer/epoch': 31, 'Trainer/steps_train': 96}
+INFO 2025-11-14 09:48:53,076 train_utils.py: 278: Train Epoch: [32][0/3] | Batch Time: 8.99 (8.99) | Data Time: 7.95 (7.95) | Mem (GB): 11.00 (11.00/11.00) | Time Elapsed: 00d 00h 07m | Losses/train_all_loss: 4.13e+00 (4.13e+00)
+INFO 2025-11-14 09:48:55,902 trainer.py: 955: Estimated time remaining: 00d 00h 07m
+INFO 2025-11-14 09:48:55,902 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:48:55,902 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 7.1363786061604815, 'Losses/train_all_loss_mask': 0.016604832684000332, 'Losses/train_all_loss_dice': 3.1512111028035483, 'Losses/train_all_loss_iou': 0.4384317596753438, 'Losses/train_all_loss_class': 3.214638873624305, 'Losses/train_all_core_loss': 7.1363786061604815, 'Trainer/where': 0.43555555555555553, 'Trainer/epoch': 32, 'Trainer/steps_train': 99}
+INFO 2025-11-14 09:49:05,497 train_utils.py: 278: Train Epoch: [33][0/3] | Batch Time: 8.97 (8.97) | Data Time: 7.90 (7.90) | Mem (GB): 12.00 (12.00/12.00) | Time Elapsed: 00d 00h 07m | Losses/train_all_loss: 4.86e+00 (4.86e+00)
+INFO 2025-11-14 09:49:08,860 trainer.py: 955: Estimated time remaining: 00d 00h 07m
+INFO 2025-11-14 09:49:08,860 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:49:08,861 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 8.077810764312744, 'Losses/train_all_loss_mask': 0.04011939683308204, 'Losses/train_all_loss_dice': 5.803335507710774, 'Losses/train_all_loss_iou': 1.2567611932754517, 'Losses/train_all_loss_class': 0.2153262048959732, 'Losses/train_all_core_loss': 8.077810764312744, 'Trainer/where': 0.44888888888888884, 'Trainer/epoch': 33, 'Trainer/steps_train': 102}
+INFO 2025-11-14 09:49:18,755 train_utils.py: 278: Train Epoch: [34][0/3] | Batch Time: 9.28 (9.28) | Data Time: 7.83 (7.83) | Mem (GB): 12.00 (12.00/12.00) | Time Elapsed: 00d 00h 07m | Losses/train_all_loss: 1.40e+01 (1.40e+01)
+INFO 2025-11-14 09:49:22,088 trainer.py: 955: Estimated time remaining: 00d 00h 07m
+INFO 2025-11-14 09:49:22,088 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:49:22,089 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 11.561567783355713, 'Losses/train_all_loss_mask': 0.058743748192985855, 'Losses/train_all_loss_dice': 7.910837173461914, 'Losses/train_all_loss_iou': 1.478853702545166, 'Losses/train_all_loss_class': 0.9970019906759262, 'Losses/train_all_core_loss': 11.561567783355713, 'Trainer/where': 0.4622222222222222, 'Trainer/epoch': 34, 'Trainer/steps_train': 105}
+INFO 2025-11-14 09:49:32,549 train_utils.py: 278: Train Epoch: [35][0/3] | Batch Time: 9.84 (9.84) | Data Time: 8.08 (8.08) | Mem (GB): 13.00 (13.00/13.00) | Time Elapsed: 00d 00h 08m | Losses/train_all_loss: 1.43e+01 (1.43e+01)
+INFO 2025-11-14 09:49:35,943 trainer.py: 955: Estimated time remaining: 00d 00h 07m
+INFO 2025-11-14 09:49:35,943 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:49:35,943 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 11.225836277008057, 'Losses/train_all_loss_mask': 0.04174718726426363, 'Losses/train_all_loss_dice': 8.592164516448975, 'Losses/train_all_loss_iou': 1.5026148160298665, 'Losses/train_all_loss_class': 0.296113512168328, 'Losses/train_all_core_loss': 11.225836277008057, 'Trainer/where': 0.4755555555555555, 'Trainer/epoch': 35, 'Trainer/steps_train': 108}
+INFO 2025-11-14 09:49:45,676 train_utils.py: 278: Train Epoch: [36][0/3] | Batch Time: 9.12 (9.12) | Data Time: 7.95 (7.95) | Mem (GB): 10.00 (10.00/10.00) | Time Elapsed: 00d 00h 08m | Losses/train_all_loss: 6.13e+00 (6.13e+00)
+INFO 2025-11-14 09:49:49,562 trainer.py: 955: Estimated time remaining: 00d 00h 07m
+INFO 2025-11-14 09:49:49,562 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:49:49,562 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 11.71661631266276, 'Losses/train_all_loss_mask': 0.0619202529390653, 'Losses/train_all_loss_dice': 7.882134437561035, 'Losses/train_all_loss_iou': 1.5610114932060242, 'Losses/train_all_loss_class': 1.035066249469916, 'Losses/train_all_core_loss': 11.71661631266276, 'Trainer/where': 0.4888888888888889, 'Trainer/epoch': 36, 'Trainer/steps_train': 111}
+INFO 2025-11-14 09:49:59,544 train_utils.py: 278: Train Epoch: [37][0/3] | Batch Time: 9.36 (9.36) | Data Time: 7.98 (7.98) | Mem (GB): 11.00 (11.00/11.00) | Time Elapsed: 00d 00h 08m | Losses/train_all_loss: 1.61e+01 (1.61e+01)
+INFO 2025-11-14 09:50:03,135 trainer.py: 955: Estimated time remaining: 00d 00h 07m
+INFO 2025-11-14 09:50:03,135 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:50:03,135 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 12.939429918924967, 'Losses/train_all_loss_mask': 0.050428036600351334, 'Losses/train_all_loss_dice': 7.263522783915202, 'Losses/train_all_loss_iou': 1.626276155312856, 'Losses/train_all_loss_class': 3.041070297981302, 'Losses/train_all_core_loss': 12.939429918924967, 'Trainer/where': 0.5022222222222222, 'Trainer/epoch': 37, 'Trainer/steps_train': 114}
+INFO 2025-11-14 09:50:12,701 train_utils.py: 278: Train Epoch: [38][0/3] | Batch Time: 8.95 (8.95) | Data Time: 7.84 (7.84) | Mem (GB): 10.00 (10.00/10.00) | Time Elapsed: 00d 00h 08m | Losses/train_all_loss: 5.64e+00 (5.64e+00)
+INFO 2025-11-14 09:50:15,561 trainer.py: 955: Estimated time remaining: 00d 00h 06m
+INFO 2025-11-14 09:50:15,561 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:50:15,561 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 4.808635393778483, 'Losses/train_all_loss_mask': 0.01879111056526502, 'Losses/train_all_loss_dice': 3.782516876856486, 'Losses/train_all_loss_iou': 0.6208477020263672, 'Losses/train_all_loss_class': 0.029448504870136578, 'Losses/train_all_core_loss': 4.808635393778483, 'Trainer/where': 0.5155555555555555, 'Trainer/epoch': 38, 'Trainer/steps_train': 117}
+INFO 2025-11-14 09:50:25,236 train_utils.py: 278: Train Epoch: [39][0/3] | Batch Time: 9.06 (9.06) | Data Time: 7.87 (7.87) | Mem (GB): 11.00 (11.00/11.00) | Time Elapsed: 00d 00h 09m | Losses/train_all_loss: 3.25e+00 (3.25e+00)
+INFO 2025-11-14 09:50:28,313 trainer.py: 955: Estimated time remaining: 00d 00h 06m
+INFO 2025-11-14 09:50:28,313 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:50:28,313 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 6.314945459365845, 'Losses/train_all_loss_mask': 0.0318158200631539, 'Losses/train_all_loss_dice': 4.931647618611653, 'Losses/train_all_loss_iou': 0.7289720972379049, 'Losses/train_all_loss_class': 0.01800943072885275, 'Losses/train_all_core_loss': 6.314945459365845, 'Trainer/where': 0.5288888888888889, 'Trainer/epoch': 39, 'Trainer/steps_train': 120}
+INFO 2025-11-14 09:50:39,155 train_utils.py: 278: Train Epoch: [40][0/3] | Batch Time: 9.76 (9.76) | Data Time: 8.33 (8.33) | Mem (GB): 12.00 (12.00/12.00) | Time Elapsed: 00d 00h 09m | Losses/train_all_loss: 8.49e+00 (8.49e+00)
+INFO 2025-11-14 09:50:42,778 trainer.py: 955: Estimated time remaining: 00d 00h 06m
+INFO 2025-11-14 09:50:42,778 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:50:42,778 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 12.789645195007324, 'Losses/train_all_loss_mask': 0.045107810447613396, 'Losses/train_all_loss_dice': 7.531504154205322, 'Losses/train_all_loss_iou': 1.6767757336298625, 'Losses/train_all_loss_class': 2.679209536562363, 'Losses/train_all_core_loss': 12.789645195007324, 'Trainer/where': 0.5422222222222222, 'Trainer/epoch': 40, 'Trainer/steps_train': 123}
+INFO 2025-11-14 09:50:52,456 train_utils.py: 278: Train Epoch: [41][0/3] | Batch Time: 9.06 (9.06) | Data Time: 7.94 (7.94) | Mem (GB): 12.00 (12.00/12.00) | Time Elapsed: 00d 00h 09m | Losses/train_all_loss: 5.72e+00 (5.72e+00)
+INFO 2025-11-14 09:50:55,858 trainer.py: 955: Estimated time remaining: 00d 00h 06m
+INFO 2025-11-14 09:50:55,859 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:50:55,859 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 9.144148031870523, 'Losses/train_all_loss_mask': 0.04615405264000098, 'Losses/train_all_loss_dice': 4.996216932932536, 'Losses/train_all_loss_iou': 1.087993085384369, 'Losses/train_all_loss_class': 2.136857525755962, 'Losses/train_all_core_loss': 9.144148031870523, 'Trainer/where': 0.5555555555555555, 'Trainer/epoch': 41, 'Trainer/steps_train': 126}
+INFO 2025-11-14 09:51:05,474 train_utils.py: 278: Train Epoch: [42][0/3] | Batch Time: 8.99 (8.99) | Data Time: 7.90 (7.90) | Mem (GB): 10.00 (10.00/10.00) | Time Elapsed: 00d 00h 09m | Losses/train_all_loss: 7.12e+00 (7.12e+00)
+INFO 2025-11-14 09:51:08,821 trainer.py: 955: Estimated time remaining: 00d 00h 05m
+INFO 2025-11-14 09:51:08,821 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:51:08,821 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 8.193738460540771, 'Losses/train_all_loss_mask': 0.03593917998174826, 'Losses/train_all_loss_dice': 5.226300239562988, 'Losses/train_all_loss_iou': 1.1142927606900532, 'Losses/train_all_loss_class': 1.1343619922796886, 'Losses/train_all_core_loss': 8.193738460540771, 'Trainer/where': 0.5688888888888889, 'Trainer/epoch': 42, 'Trainer/steps_train': 129}
+INFO 2025-11-14 09:51:18,914 train_utils.py: 278: Train Epoch: [43][0/3] | Batch Time: 9.47 (9.47) | Data Time: 7.90 (7.90) | Mem (GB): 13.00 (13.00/13.00) | Time Elapsed: 00d 00h 09m | Losses/train_all_loss: 1.23e+01 (1.23e+01)
+INFO 2025-11-14 09:51:22,242 trainer.py: 955: Estimated time remaining: 00d 00h 05m
+INFO 2025-11-14 09:51:22,242 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:51:22,243 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 10.924569447835287, 'Losses/train_all_loss_mask': 0.054708692555626236, 'Losses/train_all_loss_dice': 7.9807790120442705, 'Losses/train_all_loss_iou': 1.5485373338063557, 'Losses/train_all_loss_class': 0.3010796830058098, 'Losses/train_all_core_loss': 10.924569447835287, 'Trainer/where': 0.5822222222222222, 'Trainer/epoch': 43, 'Trainer/steps_train': 132}
+INFO 2025-11-14 09:51:31,811 train_utils.py: 278: Train Epoch: [44][0/3] | Batch Time: 8.95 (8.95) | Data Time: 7.80 (7.80) | Mem (GB): 10.00 (10.00/10.00) | Time Elapsed: 00d 00h 10m | Losses/train_all_loss: 3.88e+00 (3.88e+00)
+INFO 2025-11-14 09:51:35,362 trainer.py: 955: Estimated time remaining: 00d 00h 05m
+INFO 2025-11-14 09:51:35,362 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:51:35,362 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 9.204014619191488, 'Losses/train_all_loss_mask': 0.04672414933641752, 'Losses/train_all_loss_dice': 6.773198843002319, 'Losses/train_all_loss_iou': 1.4175891677538555, 'Losses/train_all_loss_class': 0.07874363784988721, 'Losses/train_all_core_loss': 9.204014619191488, 'Trainer/where': 0.5955555555555555, 'Trainer/epoch': 44, 'Trainer/steps_train': 135}
+INFO 2025-11-14 09:51:45,281 train_utils.py: 278: Train Epoch: [45][0/3] | Batch Time: 9.30 (9.30) | Data Time: 8.08 (8.08) | Mem (GB): 10.00 (10.00/10.00) | Time Elapsed: 00d 00h 10m | Losses/train_all_loss: 5.14e+00 (5.14e+00)
+INFO 2025-11-14 09:51:49,124 trainer.py: 955: Estimated time remaining: 00d 00h 05m
+INFO 2025-11-14 09:51:49,124 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:51:49,124 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 9.90403381983439, 'Losses/train_all_loss_mask': 0.06126248277723789, 'Losses/train_all_loss_dice': 7.39137061436971, 'Losses/train_all_loss_iou': 1.1933425664901733, 'Losses/train_all_loss_class': 0.09407069037357967, 'Losses/train_all_core_loss': 9.90403381983439, 'Trainer/where': 0.6088888888888888, 'Trainer/epoch': 45, 'Trainer/steps_train': 138}
+INFO 2025-11-14 09:51:59,363 train_utils.py: 278: Train Epoch: [46][0/3] | Batch Time: 9.63 (9.63) | Data Time: 7.94 (7.94) | Mem (GB): 9.00 (9.00/9.00) | Time Elapsed: 00d 00h 10m | Losses/train_all_loss: 2.13e+01 (2.13e+01)
+INFO 2025-11-14 09:52:02,506 trainer.py: 955: Estimated time remaining: 00d 00h 05m
+INFO 2025-11-14 09:52:02,506 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:52:02,506 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 12.658635457356771, 'Losses/train_all_loss_mask': 0.08493177654842536, 'Losses/train_all_loss_dice': 9.565151929855347, 'Losses/train_all_loss_iou': 1.2596012155214946, 'Losses/train_all_loss_class': 0.13524708524346352, 'Losses/train_all_core_loss': 12.658635457356771, 'Trainer/where': 0.6222222222222222, 'Trainer/epoch': 46, 'Trainer/steps_train': 141}
+INFO 2025-11-14 09:52:12,474 train_utils.py: 278: Train Epoch: [47][0/3] | Batch Time: 9.37 (9.37) | Data Time: 7.91 (7.91) | Mem (GB): 12.00 (12.00/12.00) | Time Elapsed: 00d 00h 10m | Losses/train_all_loss: 1.08e+01 (1.08e+01)
+INFO 2025-11-14 09:52:15,791 trainer.py: 955: Estimated time remaining: 00d 00h 05m
+INFO 2025-11-14 09:52:15,791 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:52:15,791 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 8.899535179138184, 'Losses/train_all_loss_mask': 0.042196281254291534, 'Losses/train_all_loss_dice': 6.972715059916179, 'Losses/train_all_loss_iou': 0.9658843080202738, 'Losses/train_all_loss_class': 0.11701035996278127, 'Losses/train_all_core_loss': 8.899535179138184, 'Trainer/where': 0.6355555555555555, 'Trainer/epoch': 47, 'Trainer/steps_train': 144}
+INFO 2025-11-14 09:52:25,405 train_utils.py: 278: Train Epoch: [48][0/3] | Batch Time: 9.00 (9.00) | Data Time: 7.97 (7.97) | Mem (GB): 11.00 (11.00/11.00) | Time Elapsed: 00d 00h 11m | Losses/train_all_loss: 4.47e+00 (4.47e+00)
+INFO 2025-11-14 09:52:28,228 trainer.py: 955: Estimated time remaining: 00d 00h 04m
+INFO 2025-11-14 09:52:28,228 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:52:28,229 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 4.259733279546102, 'Losses/train_all_loss_mask': 0.016068140976130962, 'Losses/train_all_loss_dice': 3.2263357639312744, 'Losses/train_all_loss_iou': 0.7006081541379293, 'Losses/train_all_loss_class': 0.011426486230144898, 'Losses/train_all_core_loss': 4.259733279546102, 'Trainer/where': 0.6488888888888888, 'Trainer/epoch': 48, 'Trainer/steps_train': 147}
+INFO 2025-11-14 09:52:38,554 train_utils.py: 278: Train Epoch: [49][0/3] | Batch Time: 9.72 (9.72) | Data Time: 8.13 (8.13) | Mem (GB): 13.00 (13.00/13.00) | Time Elapsed: 00d 00h 11m | Losses/train_all_loss: 1.43e+01 (1.43e+01)
+INFO 2025-11-14 09:52:41,669 trainer.py: 955: Estimated time remaining: 00d 00h 04m
+INFO 2025-11-14 09:52:41,670 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:52:41,670 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 10.081944783528646, 'Losses/train_all_loss_mask': 0.034486984834074974, 'Losses/train_all_loss_dice': 6.412880579630534, 'Losses/train_all_loss_iou': 1.2647204597791035, 'Losses/train_all_loss_class': 1.7146038015683491, 'Losses/train_all_core_loss': 10.081944783528646, 'Trainer/where': 0.6622222222222222, 'Trainer/epoch': 49, 'Trainer/steps_train': 150}
+INFO 2025-11-14 09:52:52,458 train_utils.py: 278: Train Epoch: [50][0/3] | Batch Time: 9.71 (9.71) | Data Time: 8.59 (8.59) | Mem (GB): 11.00 (11.00/11.00) | Time Elapsed: 00d 00h 11m | Losses/train_all_loss: 3.80e+00 (3.80e+00)
+INFO 2025-11-14 09:52:56,027 trainer.py: 955: Estimated time remaining: 00d 00h 04m
+INFO 2025-11-14 09:52:56,028 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:52:56,028 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 9.654155413309732, 'Losses/train_all_loss_mask': 0.06604589925458033, 'Losses/train_all_loss_dice': 6.919685999552409, 'Losses/train_all_loss_iou': 1.3862038056055705, 'Losses/train_all_loss_class': 0.027346813430388767, 'Losses/train_all_core_loss': 9.654155413309732, 'Trainer/where': 0.6755555555555556, 'Trainer/epoch': 50, 'Trainer/steps_train': 153}
+INFO 2025-11-14 09:53:06,540 train_utils.py: 278: Train Epoch: [51][0/3] | Batch Time: 9.88 (9.88) | Data Time: 8.26 (8.26) | Mem (GB): 13.00 (13.00/13.00) | Time Elapsed: 00d 00h 11m | Losses/train_all_loss: 1.54e+01 (1.54e+01)
+INFO 2025-11-14 09:53:09,919 trainer.py: 955: Estimated time remaining: 00d 00h 04m
+INFO 2025-11-14 09:53:09,920 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:53:09,920 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 9.717943986256918, 'Losses/train_all_loss_mask': 0.04311618581414223, 'Losses/train_all_loss_dice': 6.882924795150757, 'Losses/train_all_loss_iou': 1.5408220887184143, 'Losses/train_all_loss_class': 0.43187323212623596, 'Losses/train_all_core_loss': 9.717943986256918, 'Trainer/where': 0.6888888888888889, 'Trainer/epoch': 51, 'Trainer/steps_train': 156}
+INFO 2025-11-14 09:53:20,091 train_utils.py: 278: Train Epoch: [52][0/3] | Batch Time: 9.55 (9.55) | Data Time: 8.07 (8.07) | Mem (GB): 12.00 (12.00/12.00) | Time Elapsed: 00d 00h 11m | Losses/train_all_loss: 7.96e+00 (7.96e+00)
+INFO 2025-11-14 09:53:23,450 trainer.py: 955: Estimated time remaining: 00d 00h 04m
+INFO 2025-11-14 09:53:23,450 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:53:23,450 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 10.126294612884521, 'Losses/train_all_loss_mask': 0.045533658315738045, 'Losses/train_all_loss_dice': 6.973769903182983, 'Losses/train_all_loss_iou': 1.4768952528635662, 'Losses/train_all_loss_class': 0.7649562222262224, 'Losses/train_all_core_loss': 10.126294612884521, 'Trainer/where': 0.7022222222222222, 'Trainer/epoch': 52, 'Trainer/steps_train': 159}
+INFO 2025-11-14 09:53:33,498 train_utils.py: 278: Train Epoch: [53][0/3] | Batch Time: 9.44 (9.44) | Data Time: 7.80 (7.80) | Mem (GB): 12.00 (12.00/12.00) | Time Elapsed: 00d 00h 12m | Losses/train_all_loss: 1.69e+01 (1.69e+01)
+INFO 2025-11-14 09:53:36,347 trainer.py: 955: Estimated time remaining: 00d 00h 03m
+INFO 2025-11-14 09:53:36,347 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:53:36,347 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 9.212648709615072, 'Losses/train_all_loss_mask': 0.051653303826848664, 'Losses/train_all_loss_dice': 5.88157061735789, 'Losses/train_all_loss_iou': 0.953217347462972, 'Losses/train_all_loss_class': 1.344795122742653, 'Losses/train_all_core_loss': 9.212648709615072, 'Trainer/where': 0.7155555555555555, 'Trainer/epoch': 53, 'Trainer/steps_train': 162}
+INFO 2025-11-14 09:53:46,022 train_utils.py: 278: Train Epoch: [54][0/3] | Batch Time: 9.06 (9.06) | Data Time: 7.86 (7.86) | Mem (GB): 10.00 (10.00/10.00) | Time Elapsed: 00d 00h 12m | Losses/train_all_loss: 7.13e+00 (7.13e+00)
+INFO 2025-11-14 09:53:49,111 trainer.py: 955: Estimated time remaining: 00d 00h 03m
+INFO 2025-11-14 09:53:49,111 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:53:49,112 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 9.347790241241455, 'Losses/train_all_loss_mask': 0.07133558392524719, 'Losses/train_all_loss_dice': 6.07011620203654, 'Losses/train_all_loss_iou': 0.7358755568663279, 'Losses/train_all_loss_class': 1.1150872459014256, 'Losses/train_all_core_loss': 9.347790241241455, 'Trainer/where': 0.7288888888888888, 'Trainer/epoch': 54, 'Trainer/steps_train': 165}
+INFO 2025-11-14 09:53:59,225 train_utils.py: 278: Train Epoch: [55][0/3] | Batch Time: 9.50 (9.50) | Data Time: 8.34 (8.34) | Mem (GB): 12.00 (12.00/12.00) | Time Elapsed: 00d 00h 12m | Losses/train_all_loss: 4.87e+00 (4.87e+00)
+INFO 2025-11-14 09:54:02,065 trainer.py: 955: Estimated time remaining: 00d 00h 03m
+INFO 2025-11-14 09:54:02,066 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:54:02,066 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 4.399731318155925, 'Losses/train_all_loss_mask': 0.019179620469609897, 'Losses/train_all_loss_dice': 3.1732956568400064, 'Losses/train_all_loss_iou': 0.603490153948466, 'Losses/train_all_loss_class': 0.23935314438616237, 'Losses/train_all_core_loss': 4.399731318155925, 'Trainer/where': 0.7422222222222222, 'Trainer/epoch': 55, 'Trainer/steps_train': 168}
+INFO 2025-11-14 09:54:12,333 train_utils.py: 278: Train Epoch: [56][0/3] | Batch Time: 9.66 (9.66) | Data Time: 7.98 (7.98) | Mem (GB): 13.00 (13.00/13.00) | Time Elapsed: 00d 00h 12m | Losses/train_all_loss: 1.07e+01 (1.07e+01)
+INFO 2025-11-14 09:54:15,687 trainer.py: 955: Estimated time remaining: 00d 00h 03m
+INFO 2025-11-14 09:54:15,688 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:54:15,688 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 10.32593003908793, 'Losses/train_all_loss_mask': 0.047821141158541046, 'Losses/train_all_loss_dice': 7.542917092641194, 'Losses/train_all_loss_iou': 1.6913659969965618, 'Losses/train_all_loss_class': 0.1352231438892583, 'Losses/train_all_core_loss': 10.32593003908793, 'Trainer/where': 0.7555555555555555, 'Trainer/epoch': 56, 'Trainer/steps_train': 171}
+INFO 2025-11-14 09:54:25,651 train_utils.py: 278: Train Epoch: [57][0/3] | Batch Time: 9.34 (9.34) | Data Time: 7.94 (7.94) | Mem (GB): 12.00 (12.00/12.00) | Time Elapsed: 00d 00h 13m | Losses/train_all_loss: 9.05e+00 (9.05e+00)
+INFO 2025-11-14 09:54:29,452 trainer.py: 955: Estimated time remaining: 00d 00h 03m
+INFO 2025-11-14 09:54:29,452 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:54:29,452 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 12.425124168395996, 'Losses/train_all_loss_mask': 0.05807691936691602, 'Losses/train_all_loss_dice': 9.44981861114502, 'Losses/train_all_loss_iou': 1.7863655090332031, 'Losses/train_all_loss_class': 0.027400464440385502, 'Losses/train_all_core_loss': 12.425124168395996, 'Trainer/where': 0.7688888888888888, 'Trainer/epoch': 57, 'Trainer/steps_train': 174}
+INFO 2025-11-14 09:54:39,647 train_utils.py: 278: Train Epoch: [58][0/3] | Batch Time: 9.59 (9.59) | Data Time: 7.89 (7.89) | Mem (GB): 13.00 (13.00/13.00) | Time Elapsed: 00d 00h 13m | Losses/train_all_loss: 1.08e+01 (1.08e+01)
+INFO 2025-11-14 09:54:42,428 trainer.py: 955: Estimated time remaining: 00d 00h 02m
+INFO 2025-11-14 09:54:42,428 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:54:42,429 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 6.548120657602946, 'Losses/train_all_loss_mask': 0.02328330681969722, 'Losses/train_all_loss_dice': 4.887592633565267, 'Losses/train_all_loss_iou': 0.9403899808724722, 'Losses/train_all_loss_class': 0.25447173897797865, 'Losses/train_all_core_loss': 6.548120657602946, 'Trainer/where': 0.7822222222222222, 'Trainer/epoch': 58, 'Trainer/steps_train': 177}
+INFO 2025-11-14 09:54:52,196 train_utils.py: 278: Train Epoch: [59][0/3] | Batch Time: 9.16 (9.16) | Data Time: 8.08 (8.08) | Mem (GB): 10.00 (10.00/10.00) | Time Elapsed: 00d 00h 13m | Losses/train_all_loss: 6.23e+00 (6.23e+00)
+INFO 2025-11-14 09:54:55,032 trainer.py: 955: Estimated time remaining: 00d 00h 02m
+INFO 2025-11-14 09:54:55,032 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:54:55,032 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 4.992488066355388, 'Losses/train_all_loss_mask': 0.02116929677625497, 'Losses/train_all_loss_dice': 3.3932336966196694, 'Losses/train_all_loss_iou': 0.5678976476192474, 'Losses/train_all_loss_class': 0.607970637579759, 'Losses/train_all_core_loss': 4.992488066355388, 'Trainer/where': 0.7955555555555556, 'Trainer/epoch': 59, 'Trainer/steps_train': 180}
+INFO 2025-11-14 09:55:05,745 train_utils.py: 278: Train Epoch: [60][0/3] | Batch Time: 9.64 (9.64) | Data Time: 8.51 (8.51) | Mem (GB): 11.00 (11.00/11.00) | Time Elapsed: 00d 00h 13m | Losses/train_all_loss: 3.68e+00 (3.68e+00)
+INFO 2025-11-14 09:55:09,103 trainer.py: 955: Estimated time remaining: 00d 00h 02m
+INFO 2025-11-14 09:55:09,103 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:55:09,103 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 7.72456153233846, 'Losses/train_all_loss_mask': 0.030507010407745838, 'Losses/train_all_loss_dice': 5.840282281239827, 'Losses/train_all_loss_iou': 1.1862165331840515, 'Losses/train_all_loss_class': 0.08792205806821585, 'Losses/train_all_core_loss': 7.72456153233846, 'Trainer/where': 0.8088888888888889, 'Trainer/epoch': 60, 'Trainer/steps_train': 183}
+INFO 2025-11-14 09:55:19,066 train_utils.py: 278: Train Epoch: [61][0/3] | Batch Time: 9.35 (9.35) | Data Time: 8.00 (8.00) | Mem (GB): 12.00 (12.00/12.00) | Time Elapsed: 00d 00h 13m | Losses/train_all_loss: 8.62e+00 (8.62e+00)
+INFO 2025-11-14 09:55:21,903 trainer.py: 955: Estimated time remaining: 00d 00h 02m
+INFO 2025-11-14 09:55:21,903 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:55:21,903 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 5.908844868342082, 'Losses/train_all_loss_mask': 0.02428114724655946, 'Losses/train_all_loss_dice': 4.4765731493632, 'Losses/train_all_loss_iou': 0.9340238769849142, 'Losses/train_all_loss_class': 0.012624669432019195, 'Losses/train_all_core_loss': 5.908844868342082, 'Trainer/where': 0.8222222222222222, 'Trainer/epoch': 61, 'Trainer/steps_train': 186}
+INFO 2025-11-14 09:55:32,024 train_utils.py: 278: Train Epoch: [62][0/3] | Batch Time: 9.51 (9.51) | Data Time: 8.04 (8.04) | Mem (GB): 12.00 (12.00/12.00) | Time Elapsed: 00d 00h 14m | Losses/train_all_loss: 8.11e+00 (8.11e+00)
+INFO 2025-11-14 09:55:35,331 trainer.py: 955: Estimated time remaining: 00d 00h 02m
+INFO 2025-11-14 09:55:35,332 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:55:35,332 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 7.449600378672282, 'Losses/train_all_loss_mask': 0.032008773957689605, 'Losses/train_all_loss_dice': 5.523366212844849, 'Losses/train_all_loss_iou': 1.0110604961713154, 'Losses/train_all_loss_class': 0.27499788254499435, 'Losses/train_all_core_loss': 7.449600378672282, 'Trainer/where': 0.8355555555555555, 'Trainer/epoch': 62, 'Trainer/steps_train': 189}
+INFO 2025-11-14 09:55:45,161 train_utils.py: 278: Train Epoch: [63][0/3] | Batch Time: 9.20 (9.20) | Data Time: 7.97 (7.97) | Mem (GB): 12.00 (12.00/12.00) | Time Elapsed: 00d 00h 14m | Losses/train_all_loss: 5.50e+00 (5.50e+00)
+INFO 2025-11-14 09:55:48,932 trainer.py: 955: Estimated time remaining: 00d 00h 02m
+INFO 2025-11-14 09:55:48,932 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:55:48,933 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 13.455021858215332, 'Losses/train_all_loss_mask': 0.25521983206272125, 'Losses/train_all_loss_dice': 6.568154970804851, 'Losses/train_all_loss_iou': 1.4094128211339314, 'Losses/train_all_loss_class': 0.3730577876170476, 'Losses/train_all_core_loss': 13.455021858215332, 'Trainer/where': 0.8488888888888888, 'Trainer/epoch': 63, 'Trainer/steps_train': 192}
+INFO 2025-11-14 09:55:58,593 train_utils.py: 278: Train Epoch: [64][0/3] | Batch Time: 9.05 (9.05) | Data Time: 7.77 (7.77) | Mem (GB): 9.00 (9.00/9.00) | Time Elapsed: 00d 00h 14m | Losses/train_all_loss: 6.45e+00 (6.45e+00)
+INFO 2025-11-14 09:56:01,882 trainer.py: 955: Estimated time remaining: 00d 00h 01m
+INFO 2025-11-14 09:56:01,883 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:56:01,883 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 7.360392888387044, 'Losses/train_all_loss_mask': 0.03684833366423845, 'Losses/train_all_loss_dice': 5.459298610687256, 'Losses/train_all_loss_iou': 1.1135406692822774, 'Losses/train_all_loss_class': 0.05058728173996011, 'Losses/train_all_core_loss': 7.360392888387044, 'Trainer/where': 0.8622222222222223, 'Trainer/epoch': 64, 'Trainer/steps_train': 195}
+INFO 2025-11-14 09:56:12,405 train_utils.py: 278: Train Epoch: [65][0/3] | Batch Time: 9.92 (9.92) | Data Time: 8.45 (8.45) | Mem (GB): 12.00 (12.00/12.00) | Time Elapsed: 00d 00h 14m | Losses/train_all_loss: 7.94e+00 (7.94e+00)
+INFO 2025-11-14 09:56:16,252 trainer.py: 955: Estimated time remaining: 00d 00h 01m
+INFO 2025-11-14 09:56:16,253 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:56:16,253 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 15.529379844665527, 'Losses/train_all_loss_mask': 0.22461885338028273, 'Losses/train_all_loss_dice': 9.050521691640219, 'Losses/train_all_loss_iou': 1.5806979338328044, 'Losses/train_all_loss_class': 0.40578299822906655, 'Losses/train_all_core_loss': 15.529379844665527, 'Trainer/where': 0.8755555555555556, 'Trainer/epoch': 65, 'Trainer/steps_train': 198}
+INFO 2025-11-14 09:56:26,432 train_utils.py: 278: Train Epoch: [66][0/3] | Batch Time: 9.57 (9.57) | Data Time: 8.03 (8.03) | Mem (GB): 13.00 (13.00/13.00) | Time Elapsed: 00d 00h 15m | Losses/train_all_loss: 1.33e+01 (1.33e+01)
+INFO 2025-11-14 09:56:29,543 trainer.py: 955: Estimated time remaining: 00d 00h 01m
+INFO 2025-11-14 09:56:29,543 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:56:29,544 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 9.2966202100118, 'Losses/train_all_loss_mask': 0.05203197958568732, 'Losses/train_all_loss_dice': 6.88933785756429, 'Losses/train_all_loss_iou': 1.3293506900469463, 'Losses/train_all_loss_class': 0.03729223149518172, 'Losses/train_all_core_loss': 9.2966202100118, 'Trainer/where': 0.888888888888889, 'Trainer/epoch': 66, 'Trainer/steps_train': 201}
+INFO 2025-11-14 09:56:39,167 train_utils.py: 278: Train Epoch: [67][0/3] | Batch Time: 9.01 (9.01) | Data Time: 7.93 (7.93) | Mem (GB): 10.00 (10.00/10.00) | Time Elapsed: 00d 00h 15m | Losses/train_all_loss: 6.46e+00 (6.46e+00)
+INFO 2025-11-14 09:56:42,513 trainer.py: 955: Estimated time remaining: 00d 00h 01m
+INFO 2025-11-14 09:56:42,513 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:56:42,514 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 8.151275316874186, 'Losses/train_all_loss_mask': 0.02930325238655011, 'Losses/train_all_loss_dice': 5.067237854003906, 'Losses/train_all_loss_iou': 1.0587091644605, 'Losses/train_all_loss_class': 1.4392637945711613, 'Losses/train_all_core_loss': 8.151275316874186, 'Trainer/where': 0.9022222222222223, 'Trainer/epoch': 67, 'Trainer/steps_train': 204}
+INFO 2025-11-14 09:56:52,813 train_utils.py: 278: Train Epoch: [68][0/3] | Batch Time: 9.67 (9.67) | Data Time: 8.01 (8.01) | Mem (GB): 13.00 (13.00/13.00) | Time Elapsed: 00d 00h 15m | Losses/train_all_loss: 1.23e+01 (1.23e+01)
+INFO 2025-11-14 09:56:56,285 trainer.py: 955: Estimated time remaining: 00d 00h 01m
+INFO 2025-11-14 09:56:56,286 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:56:56,286 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 12.111329078674316, 'Losses/train_all_loss_mask': 0.03920498148848613, 'Losses/train_all_loss_dice': 6.330534934997559, 'Losses/train_all_loss_iou': 1.453324596087138, 'Losses/train_all_loss_class': 3.5433703139424324, 'Losses/train_all_core_loss': 12.111329078674316, 'Trainer/where': 0.9155555555555556, 'Trainer/epoch': 68, 'Trainer/steps_train': 207}
+INFO 2025-11-14 09:57:05,968 train_utils.py: 278: Train Epoch: [69][0/3] | Batch Time: 9.07 (9.07) | Data Time: 7.88 (7.88) | Mem (GB): 12.00 (12.00/12.00) | Time Elapsed: 00d 00h 15m | Losses/train_all_loss: 4.82e+00 (4.82e+00)
+INFO 2025-11-14 09:57:09,237 trainer.py: 955: Estimated time remaining: 00d 00h 00m
+INFO 2025-11-14 09:57:09,237 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:57:09,237 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 7.073819478352864, 'Losses/train_all_loss_mask': 0.029064372802774113, 'Losses/train_all_loss_dice': 5.36688216527303, 'Losses/train_all_loss_iou': 0.9992243051528931, 'Losses/train_all_loss_class': 0.12642542272806168, 'Losses/train_all_core_loss': 7.073819478352864, 'Trainer/where': 0.928888888888889, 'Trainer/epoch': 69, 'Trainer/steps_train': 210}
+INFO 2025-11-14 09:57:19,728 train_utils.py: 278: Train Epoch: [70][0/3] | Batch Time: 9.32 (9.32) | Data Time: 8.19 (8.19) | Mem (GB): 12.00 (12.00/12.00) | Time Elapsed: 00d 00h 15m | Losses/train_all_loss: 4.63e+00 (4.63e+00)
+INFO 2025-11-14 09:57:22,584 trainer.py: 955: Estimated time remaining: 00d 00h 00m
+INFO 2025-11-14 09:57:22,585 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:57:22,585 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 4.541389624277751, 'Losses/train_all_loss_mask': 0.013143870358665785, 'Losses/train_all_loss_dice': 3.4934889475504556, 'Losses/train_all_loss_iou': 0.7262800137201945, 'Losses/train_all_loss_class': 0.058743079037715994, 'Losses/train_all_core_loss': 4.541389624277751, 'Trainer/where': 0.9422222222222223, 'Trainer/epoch': 70, 'Trainer/steps_train': 213}
+INFO 2025-11-14 09:57:32,812 train_utils.py: 278: Train Epoch: [71][0/3] | Batch Time: 9.62 (9.62) | Data Time: 8.07 (8.07) | Mem (GB): 11.00 (11.00/11.00) | Time Elapsed: 00d 00h 16m | Losses/train_all_loss: 1.44e+01 (1.44e+01)
+INFO 2025-11-14 09:57:36,135 trainer.py: 955: Estimated time remaining: 00d 00h 00m
+INFO 2025-11-14 09:57:36,135 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:57:36,135 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 11.259806950887045, 'Losses/train_all_loss_mask': 0.058274791886409126, 'Losses/train_all_loss_dice': 8.631272315979004, 'Losses/train_all_loss_iou': 1.43331245581309, 'Losses/train_all_loss_class': 0.029726534926642973, 'Losses/train_all_core_loss': 11.259806950887045, 'Trainer/where': 0.9555555555555556, 'Trainer/epoch': 71, 'Trainer/steps_train': 216}
+INFO 2025-11-14 09:57:45,729 train_utils.py: 278: Train Epoch: [72][0/3] | Batch Time: 8.99 (8.99) | Data Time: 7.91 (7.91) | Mem (GB): 11.00 (11.00/11.00) | Time Elapsed: 00d 00h 16m | Losses/train_all_loss: 3.64e+00 (3.64e+00)
+INFO 2025-11-14 09:57:49,316 trainer.py: 955: Estimated time remaining: 00d 00h 00m
+INFO 2025-11-14 09:57:49,317 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:57:49,317 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 9.07860517501831, 'Losses/train_all_loss_mask': 0.043220014621814094, 'Losses/train_all_loss_dice': 6.632063070933024, 'Losses/train_all_loss_iou': 1.5092626810073853, 'Losses/train_all_loss_class': 0.07287878325829904, 'Losses/train_all_core_loss': 9.07860517501831, 'Trainer/where': 0.9688888888888889, 'Trainer/epoch': 72, 'Trainer/steps_train': 219}
+INFO 2025-11-14 09:57:58,941 train_utils.py: 278: Train Epoch: [73][0/3] | Batch Time: 9.00 (9.00) | Data Time: 7.86 (7.86) | Mem (GB): 12.00 (12.00/12.00) | Time Elapsed: 00d 00h 16m | Losses/train_all_loss: 5.26e+00 (5.26e+00)
+INFO 2025-11-14 09:58:01,787 trainer.py: 955: Estimated time remaining: 00d 00h 00m
+INFO 2025-11-14 09:58:01,787 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:58:01,787 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 6.225208441416423, 'Losses/train_all_loss_mask': 0.018101554984847706, 'Losses/train_all_loss_dice': 3.400322357813517, 'Losses/train_all_loss_iou': 0.5236244201660156, 'Losses/train_all_loss_class': 1.939230737897257, 'Losses/train_all_core_loss': 6.225208441416423, 'Trainer/where': 0.9822222222222223, 'Trainer/epoch': 73, 'Trainer/steps_train': 222}
+INFO 2025-11-14 09:58:11,475 train_utils.py: 278: Train Epoch: [74][0/3] | Batch Time: 9.08 (9.08) | Data Time: 7.95 (7.95) | Mem (GB): 10.00 (10.00/10.00) | Time Elapsed: 00d 00h 16m | Losses/train_all_loss: 3.15e+00 (3.15e+00)
+INFO 2025-11-14 09:58:14,555 trainer.py: 955: Estimated time remaining: 00d 00h 00m
+INFO 2025-11-14 09:58:14,555 trainer.py: 897: Synchronizing meters
+INFO 2025-11-14 09:58:14,555 trainer.py: 835: Losses and meters: {'Losses/train_all_loss': 5.357598384221395, 'Losses/train_all_loss_mask': 0.028810276339451473, 'Losses/train_all_loss_dice': 3.8671167691548667, 'Losses/train_all_loss_iou': 0.8552794953187307, 'Losses/train_all_loss_class': 0.05899672179172436, 'Losses/train_all_core_loss': 5.357598384221395, 'Trainer/where': 0.9955555555555556, 'Trainer/epoch': 74, 'Trainer/steps_train': 225}
